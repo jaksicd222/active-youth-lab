@@ -90,6 +90,16 @@ const publications = [
         "Đorđić",
         "Višnja"
       ]
+    ],
+    "orcidWorkKeys": [
+      "0000-0001-9580-6944:207823411",
+      "0000-0002-2068-8442:207822235",
+      "0000-0002-2278-0111:207825052",
+      "0000-0002-2788-493X:207822186",
+      "0000-0002-2788-493X:235451444",
+      "0000-0002-3059-2719:207831063",
+      "0000-0003-3628-4239:212178265",
+      "0000-0003-3628-4239:212181834"
     ]
   },
   {
@@ -147,6 +157,10 @@ const publications = [
         "Starc",
         "Gregor"
       ]
+    ],
+    "orcidWorkKeys": [
+      "0000-0002-2788-493X:215029908",
+      "0000-0002-2788-493X:215813981"
     ]
   },
   {
@@ -405,7 +419,10 @@ const publications = [
         "Salome"
       ]
     ],
-    "note": "Published online in October 2024 and included in the January 2025 issue."
+    "note": "Published online in October 2024 and included in the January 2025 issue.",
+    "orcidWorkKeys": [
+      "0000-0002-2788-493X:215813966"
+    ]
   },
   {
     "id": 4,
@@ -451,7 +468,7 @@ const publications = [
     "issue": "1",
     "pages": "37-46",
     "doi": "10.5937/spes2601037M",
-    "url": "https://doi.org/10.5937/spes2601037M",
+    "url": "https://doi.org/10.5937/spes2601037m",
     "lab": [
       "visnja",
       "lidija",
@@ -479,7 +496,11 @@ const publications = [
         "Boris"
       ]
     ],
-    "note": "Posted online in December 2025 and assigned to volume 13, issue 1 (2026)."
+    "note": "Posted online in December 2025 and assigned to volume 13, issue 1 (2026).",
+    "orcidWorkKeys": [
+      "0000-0002-2788-493X:218243099",
+      "0000-0003-3628-4239:218244428"
+    ]
   },
   {
     "id": 7,
@@ -536,6 +557,9 @@ const publications = [
         "Drid",
         "Patrik"
       ]
+    ],
+    "orcidWorkKeys": [
+      "0000-0003-3628-4239:212178360"
     ]
   },
   {
@@ -577,6 +601,9 @@ const publications = [
         "Drid",
         "Patrik"
       ]
+    ],
+    "orcidWorkKeys": [
+      "0000-0003-3628-4239:212178383"
     ]
   },
   {
@@ -630,6 +657,10 @@ const publications = [
         "Drid",
         "Patrik"
       ]
+    ],
+    "orcidWorkKeys": [
+      "0000-0003-3628-4239:108405677",
+      "0000-0003-3628-4239:212181832"
     ]
   },
   {
@@ -687,6 +718,9 @@ const publications = [
         "Drid",
         "Patrik"
       ]
+    ],
+    "orcidWorkKeys": [
+      "0000-0003-3628-4239:212178405"
     ]
   },
   {
@@ -699,7 +733,7 @@ const publications = [
     "issue": "4",
     "pages": "540-551",
     "doi": "10.23736/S0025-7826.19.03498-7",
-    "url": "https://doi.org/10.23736/S0025-7826.19.03498-7",
+    "url": "https://doi.org/10.23736/s0025-7826.19.03498-7",
     "lab": [
       "tanja"
     ],
@@ -709,7 +743,10 @@ const publications = [
         "Tatjana"
       ]
     ],
-    "note": "Volume 72, issue 4 is the 2019 issue. Crossref lists a January 2020 publication date."
+    "note": "Volume 72, issue 4 is the 2019 issue. Crossref lists a January 2020 publication date.",
+    "orcidWorkKeys": [
+      "0000-0003-3628-4239:212178420"
+    ]
   },
   {
     "id": 12,
@@ -1143,6 +1180,10 @@ const publications = [
         "Stojanović",
         "Marko D. M."
       ]
+    ],
+    "orcidWorkKeys": [
+      "0000-0002-2278-0111:201247938",
+      "0000-0002-2278-0111:201503950"
     ]
   },
   {
@@ -1193,6 +1234,9 @@ const publications = [
         "Drid",
         "Patrik"
       ]
+    ],
+    "orcidWorkKeys": [
+      "0000-0001-9580-6944:121960197"
     ]
   },
   {
@@ -1239,6 +1283,10 @@ const publications = [
         "Drid",
         "Patrik"
       ]
+    ],
+    "orcidWorkKeys": [
+      "0000-0001-9580-6944:127711870",
+      "0000-0001-9580-6944:128030961"
     ]
   },
   {
@@ -1302,6 +1350,10 @@ const publications = [
         "Čavala",
         "Marijana"
       ]
+    ],
+    "orcidWorkKeys": [
+      "0000-0001-9580-6944:161317192",
+      "0000-0002-2278-0111:161316252"
     ]
   },
   {
@@ -1349,7 +1401,11 @@ const publications = [
         "Sergej M."
       ]
     ],
-    "note": "Published online in December 2025. The journal cites this work as volume 26, article 90 (2026)."
+    "note": "Published online in December 2025. The journal cites this work as volume 26, article 90 (2026).",
+    "orcidWorkKeys": [
+      "0000-0002-2788-493X:215029854",
+      "0000-0002-2788-493X:215813964"
+    ]
   },
   {
     "id": 28,
@@ -1422,6 +1478,9 @@ const publications = [
         "Dobrescu",
         "Tatiana"
       ]
+    ],
+    "orcidWorkKeys": [
+      "0000-0002-2068-8442:193404900"
     ]
   },
   {
@@ -1525,7 +1584,10 @@ const publications = [
         "Dejan"
       ]
     ],
-    "alternate": "IMPACT OF MOTORIC ACHIVEMENT AND DIETARY HABITS ON STUDENTS’ CARDIOVASCULAR ENDURANCE"
+    "alternate": "IMPACT OF MOTORIC ACHIVEMENT AND DIETARY HABITS ON STUDENTS’ CARDIOVASCULAR ENDURANCE",
+    "orcidWorkKeys": [
+      "0000-0002-2068-8442:193417487"
+    ]
   },
   {
     "id": 31,
@@ -1570,6 +1632,9 @@ const publications = [
         "Stanković",
         "Veroljub"
       ]
+    ],
+    "orcidWorkKeys": [
+      "0000-0002-2068-8442:193417486"
     ]
   },
   {
@@ -1948,7 +2013,11 @@ const publications = [
       25
     ],
     "publisher": "MDPI AG",
-    "id": 40
+    "id": 40,
+    "orcidWorkKeys": [
+      "0000-0002-2788-493X:234596778",
+      "0000-0002-2788-493X:235013608"
+    ]
   },
   {
     "type": "article",
@@ -9508,7 +9577,11 @@ const publications = [
       14
     ],
     "publisher": "Springer Science and Business Media LLC",
-    "id": 41
+    "id": 41,
+    "orcidWorkKeys": [
+      "0000-0002-2788-493X:215029478",
+      "0000-0002-2788-493X:217025777"
+    ]
   },
   {
     "type": "article",
@@ -9992,7 +10065,10 @@ const publications = [
       1
     ],
     "publisher": "Human Kinetics",
-    "id": 42
+    "id": 42,
+    "orcidWorkKeys": [
+      "0000-0002-2788-493X:235450632"
+    ]
   },
   {
     "type": "article",
@@ -17552,7 +17628,10 @@ const publications = [
       0
     ],
     "publisher": "Springer Science and Business Media LLC",
-    "id": 43
+    "id": 43,
+    "orcidWorkKeys": [
+      "0000-0002-2788-493X:235451439"
+    ]
   },
   {
     "type": "article",
@@ -17816,7 +17895,10 @@ const publications = [
       0
     ],
     "publisher": "Springer Science and Business Media LLC",
-    "id": 44
+    "id": 44,
+    "orcidWorkKeys": [
+      "0000-0002-2788-493X:215813953"
+    ]
   },
   {
     "type": "article",
@@ -17848,7 +17930,10 @@ const publications = [
       17
     ],
     "publisher": "Faculty of Sport and Physical Education, Novi Sad University",
-    "id": 45
+    "id": 45,
+    "orcidWorkKeys": [
+      "0000-0003-3628-4239:212181833"
+    ]
   },
   {
     "type": "article",
@@ -17880,7 +17965,10 @@ const publications = [
       0
     ],
     "publisher": "Centre for Evaluation in Education and Science (CEON/CEES)",
-    "id": 46
+    "id": 46,
+    "orcidWorkKeys": [
+      "0000-0003-3628-4239:212181831"
+    ]
   },
   {
     "type": "article",
@@ -17912,7 +18000,10 @@ const publications = [
       0
     ],
     "publisher": "National Library of Serbia",
-    "id": 47
+    "id": 47,
+    "orcidWorkKeys": [
+      "0000-0003-3628-4239:212181829"
+    ]
   },
   {
     "type": "article",
@@ -17948,7 +18039,10 @@ const publications = [
       29
     ],
     "publisher": "John Paul II University in Biała Podlaska",
-    "id": 48
+    "id": 48,
+    "orcidWorkKeys": [
+      "0000-0002-3059-2719:231605637"
+    ]
   },
   {
     "type": "article",
@@ -18037,7 +18131,11 @@ const publications = [
       18
     ],
     "publisher": "SAGE Publications",
-    "id": 49
+    "id": 49,
+    "orcidWorkKeys": [
+      "0000-0002-2278-0111:218084094",
+      "0000-0002-3059-2719:218079148"
+    ]
   },
   {
     "type": "article",
@@ -18085,7 +18183,10 @@ const publications = [
       15
     ],
     "publisher": "Faculty of Sport and Physical Education, Novi Sad University",
-    "id": 50
+    "id": 50,
+    "orcidWorkKeys": [
+      "0000-0002-3059-2719:217655681"
+    ]
   },
   {
     "type": "article",
@@ -18133,7 +18234,10 @@ const publications = [
       15
     ],
     "publisher": "Faculty of Sport and Physical Education, Novi Sad University",
-    "id": 51
+    "id": 51,
+    "orcidWorkKeys": [
+      "0000-0002-3059-2719:200057056"
+    ]
   },
   {
     "type": "article",
@@ -18245,7 +18349,10 @@ const publications = [
       27
     ],
     "publisher": "Springer Science and Business Media LLC",
-    "id": 52
+    "id": 52,
+    "orcidWorkKeys": [
+      "0000-0002-3059-2719:198168875"
+    ]
   },
   {
     "type": "article",
@@ -18294,7 +18401,12 @@ const publications = [
       5
     ],
     "publisher": "John Paul II University in Biała Podlaska",
-    "id": 53
+    "id": 53,
+    "orcidWorkKeys": [
+      "0000-0002-3059-2719:186461569",
+      "0000-0002-3059-2719:204529971",
+      "0000-0002-6633-3575:199536271"
+    ]
   },
   {
     "type": "article",
@@ -18347,7 +18459,13 @@ const publications = [
       21
     ],
     "publisher": "MDPI AG",
-    "id": 54
+    "id": 54,
+    "orcidWorkKeys": [
+      "0000-0002-3059-2719:182611570",
+      "0000-0002-3059-2719:182943270",
+      "0000-0002-6633-3575:182611976",
+      "0000-0002-6633-3575:182943271"
+    ]
   },
   {
     "type": "article",
@@ -18392,7 +18510,12 @@ const publications = [
       0
     ],
     "publisher": "Frontiers Media SA",
-    "id": 55
+    "id": 55,
+    "wos": "WOS:001411636000001",
+    "orcidWorkKeys": [
+      "0000-0002-3059-2719:182647116",
+      "0000-0002-6633-3575:180016696"
+    ]
   },
   {
     "type": "article",
@@ -18433,7 +18556,11 @@ const publications = [
       0
     ],
     "publisher": "Frontiers Media SA",
-    "id": 56
+    "id": 56,
+    "wos": "WOS:001414089600001",
+    "orcidWorkKeys": [
+      "0000-0002-6633-3575:179927561"
+    ]
   },
   {
     "type": "article",
@@ -18494,7 +18621,13 @@ const publications = [
       8
     ],
     "publisher": "MDPI AG",
-    "id": 57
+    "id": 57,
+    "orcidWorkKeys": [
+      "0000-0001-9580-6944:232704214",
+      "0000-0001-9580-6944:233303670",
+      "0000-0002-2278-0111:232708736",
+      "0000-0002-2278-0111:233303671"
+    ]
   },
   {
     "type": "article",
@@ -18542,7 +18675,11 @@ const publications = [
       23
     ],
     "publisher": "MDPI AG",
-    "id": 58
+    "id": 58,
+    "orcidWorkKeys": [
+      "0000-0002-2278-0111:212662891",
+      "0000-0002-2278-0111:213029390"
+    ]
   },
   {
     "type": "article",
@@ -18574,7 +18711,10 @@ const publications = [
       9
     ],
     "publisher": "Faculty of Sport and Physical Education, Novi Sad University",
-    "id": 59
+    "id": 59,
+    "orcidWorkKeys": [
+      "0000-0002-2278-0111:173352804"
+    ]
   },
   {
     "type": "article",
@@ -18610,7 +18750,10 @@ const publications = [
       28
     ],
     "publisher": "Akdeniz Spor Bilimleri Dergisi (Mediterranean Journal of Sport Science)",
-    "id": 60
+    "id": 60,
+    "orcidWorkKeys": [
+      "0000-0002-2278-0111:149419029"
+    ]
   },
   {
     "type": "article",
@@ -18646,7 +18789,10 @@ const publications = [
       8
     ],
     "publisher": "John Paul II University in Biała Podlaska",
-    "id": 61
+    "id": 61,
+    "orcidWorkKeys": [
+      "0000-0002-2510-3044:226097552"
+    ]
   },
   {
     "type": "article",
@@ -18702,7 +18848,10 @@ const publications = [
       20
     ],
     "publisher": "MMSx Authority Institute for Movement Mechanics & Biomechanics Research",
-    "id": 62
+    "id": 62,
+    "orcidWorkKeys": [
+      "0000-0002-2510-3044:206399988"
+    ]
   },
   {
     "type": "article",
@@ -18758,7 +18907,12 @@ const publications = [
       30
     ],
     "publisher": "Informa UK Limited",
-    "id": 63
+    "id": 63,
+    "wos": "WOS:001720774800002",
+    "orcidWorkKeys": [
+      "0000-0002-2510-3044:196407188",
+      "0000-0002-2510-3044:199641893"
+    ]
   },
   {
     "type": "article",
@@ -18838,7 +18992,10 @@ const publications = [
       29
     ],
     "publisher": "Frontiers Media SA",
-    "id": 64
+    "id": 64,
+    "orcidWorkKeys": [
+      "0000-0002-2510-3044:196407521"
+    ]
   },
   {
     "type": "article",
@@ -18902,7 +19059,10 @@ const publications = [
       25
     ],
     "publisher": "Informa UK Limited",
-    "id": 65
+    "id": 65,
+    "orcidWorkKeys": [
+      "0000-0002-2510-3044:196407511"
+    ]
   },
   {
     "type": "article",
@@ -18966,7 +19126,12 @@ const publications = [
       18
     ],
     "publisher": "MDPI AG",
-    "id": 66
+    "id": 66,
+    "orcidWorkKeys": [
+      "0000-0002-2510-3044:188195077",
+      "0000-0002-2510-3044:188438237",
+      "0000-0002-2510-3044:196407858"
+    ]
   },
   {
     "type": "article",
@@ -19022,7 +19187,10 @@ const publications = [
       17
     ],
     "publisher": "Informa UK Limited",
-    "id": 67
+    "id": 67,
+    "orcidWorkKeys": [
+      "0000-0002-2510-3044:196407228"
+    ]
   },
   {
     "type": "article",
@@ -19118,7 +19286,11 @@ const publications = [
       0
     ],
     "publisher": "Edizioni Minerva Medica",
-    "id": 68
+    "id": 68,
+    "wos": "WOS:001626508200001",
+    "orcidWorkKeys": [
+      "0000-0002-2510-3044:199641894"
+    ]
   },
   {
     "type": "article",
@@ -19174,7 +19346,10 @@ const publications = [
       0
     ],
     "publisher": "Elsevier BV",
-    "id": 69
+    "id": 69,
+    "orcidWorkKeys": [
+      "0000-0002-2510-3044:196408430"
+    ]
   },
   {
     "type": "article",
@@ -19318,7 +19493,10 @@ const publications = [
       8
     ],
     "publisher": "Pensoft Publishers",
-    "id": 71
+    "id": 71,
+    "orcidWorkKeys": [
+      "0000-0002-6633-3575:213934882"
+    ]
   },
   {
     "type": "article",
@@ -19362,7 +19540,11 @@ const publications = [
       0
     ],
     "publisher": "Frontiers Media SA",
-    "id": 72
+    "id": 72,
+    "wos": "WOS:001715638900001",
+    "orcidWorkKeys": [
+      "0000-0002-6633-3575:213581804"
+    ]
   },
   {
     "type": "article",
@@ -19398,7 +19580,11 @@ const publications = [
       0
     ],
     "publisher": "Frontiers Media SA",
-    "id": 73
+    "id": 73,
+    "wos": "WOS:001668578000001",
+    "orcidWorkKeys": [
+      "0000-0002-6633-3575:202943699"
+    ]
   },
   {
     "type": "article",
@@ -19550,7 +19736,11 @@ const publications = [
       0
     ],
     "publisher": "Oxford University Press (OUP)",
-    "id": 74
+    "id": 74,
+    "wos": "WOS:001727710100001",
+    "orcidWorkKeys": [
+      "0000-0002-6633-3575:213581803"
+    ]
   },
   {
     "type": "article",
@@ -19634,7 +19824,11 @@ const publications = [
       0
     ],
     "publisher": "Frontiers Media SA",
-    "id": 76
+    "id": 76,
+    "wos": "WOS:001418052000001",
+    "orcidWorkKeys": [
+      "0000-0002-6633-3575:179927557"
+    ]
   },
   {
     "type": "article",
@@ -20405,5 +20599,548 @@ const publications = [
     "publisher": "Springer Science and Business Media LLC",
     "id": 90,
     "verificationUrl": "https://biz.nevsehir.edu.tr/sakpinar/en"
+  },
+  {
+    "type": "article",
+    "title": "Immediate Environment and Its Influence on Entrepreneurship of Generation Z Representatives",
+    "year": 2025,
+    "venue": "European Research Studies Journal",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "wos": "",
+    "url": "https://ersj.eu/journal/4135",
+    "lab": [
+      "radenko"
+    ],
+    "authors": [
+      [
+        "Radenko Matic",
+        ""
+      ]
+    ],
+    "source": "ORCID (public work record)",
+    "publicationDate": [
+      2025,
+      11,
+      20
+    ],
+    "authorsIncomplete": true,
+    "orcidWorkKeys": [
+      "0000-0002-3059-2719:198136884"
+    ],
+    "orcidCitation": "Agnieszka Siedlecka Et Al (2025). Immediate Environment and Its Influence on Entrepreneurship of Generation Z Representatives, European Research Studies Journal Volume XXVIII Issue 4, 644-664",
+    "orcidCitationType": "formatted-apa",
+    "id": 91
+  },
+  {
+    "type": "article",
+    "title": "Somatotype of Contemporary Dancers",
+    "year": 2026,
+    "venue": "INTERNATIONAL JOURNAL OF MORPHOLOGY",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "wos": "WOS:001769236000014",
+    "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:001769236000014",
+    "lab": [
+      "damjan"
+    ],
+    "authors": [],
+    "source": "ORCID (public work record)",
+    "publicationDate": [
+      2026,
+      0,
+      0
+    ],
+    "authorsIncomplete": true,
+    "orcidWorkKeys": [
+      "0000-0002-2278-0111:236513605"
+    ],
+    "id": 92
+  },
+  {
+    "type": "article",
+    "title": "Abstracts from the 6th International Scientific Conference on Exercise and Quality of Life",
+    "year": 2024,
+    "venue": "BMC Proceedings",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "10.1186/s12919-024-00297-y",
+    "wos": "",
+    "url": "https://doi.org/10.1186/s12919-024-00297-y",
+    "lab": [
+      "damjan"
+    ],
+    "authors": [
+      [
+        "Damjan Jakšić",
+        ""
+      ]
+    ],
+    "source": "ORCID (public work record)",
+    "publicationDate": [
+      2024,
+      7,
+      19
+    ],
+    "authorsIncomplete": true,
+    "orcidWorkKeys": [
+      "0000-0002-2278-0111:165049667"
+    ],
+    "id": 93
+  },
+  {
+    "type": "article",
+    "title": "The Effects of 8-Week Hydrogen-Rich Water Consumption on Appetite, Body Composition, Sleep Quality and Circulating Glucagon-like Peptide-1 in Obese Men and Women (HYDRAPPET): A Randomized Controlled Trial",
+    "year": 2025,
+    "venue": "Preprints.org",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "10.20944/preprints202505.1491.v1",
+    "wos": "",
+    "url": "https://doi.org/10.20944/preprints202505.1491.v1",
+    "lab": [
+      "darinka"
+    ],
+    "authors": [
+      [
+        "Todorovic",
+        "Nikola"
+      ],
+      [
+        "Baltic",
+        "Sonja"
+      ],
+      [
+        "Nedeljkovic",
+        "David"
+      ],
+      [
+        "Kuzmanovic",
+        "Jovan"
+      ],
+      [
+        "Korovljev",
+        "Darinka"
+      ],
+      [
+        "Javorac",
+        "Dejan"
+      ],
+      [
+        "Bijelic",
+        "Katarina"
+      ],
+      [
+        "Kladar",
+        "Nebojsa"
+      ],
+      [
+        "Tarnava",
+        "Alex"
+      ],
+      [
+        "Ostojic",
+        "Sergej M."
+      ]
+    ],
+    "source": "ORCID (public work record)",
+    "publicationDate": [
+      2025,
+      0,
+      0
+    ],
+    "authorsIncomplete": true,
+    "orcidWorkKeys": [
+      "0000-0002-2510-3044:199621398"
+    ],
+    "id": 94
+  },
+  {
+    "type": "article",
+    "title": "Parental estimates of children’s weight status: evidence from Serbian children aged 6–9 years",
+    "year": 2025,
+    "venue": "BMC Pediatrics",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "wos": "",
+    "url": "https://doi.org/10.1186/s12887-025-06419-5",
+    "lab": [
+      "lidija"
+    ],
+    "authors": [
+      [
+        "Sabolč Halaši",
+        ""
+      ],
+      [
+        "Višnja Đođić",
+        ""
+      ],
+      [
+        "Lidija Marković",
+        ""
+      ],
+      [
+        "Dragan Cvejić",
+        ""
+      ],
+      [
+        "Predrag Božić",
+        ""
+      ],
+      [
+        "Nebojša Trajković",
+        ""
+      ],
+      [
+        "Sergej M. Ostojić",
+        ""
+      ]
+    ],
+    "source": "ORCID (public work record)",
+    "publicationDate": [
+      2025,
+      12,
+      0
+    ],
+    "authorsIncomplete": true,
+    "orcidWorkKeys": [
+      "0000-0002-2068-8442:200588912"
+    ],
+    "id": 95
+  },
+  {
+    "type": "article",
+    "title": "Effects of postprandial exercise on time above range in individuals with type 2 diabetes mellitus: Systematic review and meta-analysis",
+    "year": 2025,
+    "venue": "",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "wos": "",
+    "url": "https://orcid.org/0000-0002-2068-8442",
+    "lab": [
+      "lidija"
+    ],
+    "authors": [
+      [
+        "Anja Lazić",
+        ""
+      ],
+      [
+        "Lidija Marković",
+        ""
+      ],
+      [
+        "Nikolina Pupovac",
+        ""
+      ],
+      [
+        "Stefan Pivač",
+        ""
+      ],
+      [
+        "Nebojša Trajković",
+        ""
+      ]
+    ],
+    "source": "ORCID (public work record)",
+    "publicationDate": [
+      2025,
+      10,
+      0
+    ],
+    "authorsIncomplete": true,
+    "orcidWorkKeys": [
+      "0000-0002-2068-8442:200588701"
+    ],
+    "id": 96
+  },
+  {
+    "type": "article",
+    "title": "Gender and sport participation as determinants of sleep hygiene in elementary school students",
+    "year": 2025,
+    "venue": "Anthropological and Theo-anthropological View on Physical Activity",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "wos": "",
+    "url": "https://doi.org/10.5937/ATAVPA24",
+    "lab": [
+      "lidija"
+    ],
+    "authors": [
+      [
+        "Milan Cvetković",
+        ""
+      ],
+      [
+        "Višnja Đorđić",
+        ""
+      ],
+      [
+        "Boris Popović",
+        ""
+      ],
+      [
+        "Tatjana Tubić",
+        ""
+      ],
+      [
+        "Lidija Marković",
+        ""
+      ],
+      [
+        "Snežana Damjanović",
+        ""
+      ]
+    ],
+    "source": "ORCID (public work record)",
+    "publicationDate": [
+      2025,
+      3,
+      0
+    ],
+    "authorsIncomplete": true,
+    "orcidWorkKeys": [
+      "0000-0002-2068-8442:200588457"
+    ],
+    "id": 97
+  },
+  {
+    "type": "article",
+    "title": "Serbian adolescents’ sport participation, social media usage and mental health: A cause for concern?",
+    "year": 2025,
+    "venue": "12th International Scientific Conference “Anthropological and Theo-anthropological View on Physical Activity",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "wos": "",
+    "url": "https://orcid.org/0000-0002-2068-8442",
+    "lab": [
+      "lidija"
+    ],
+    "authors": [
+      [
+        "Lidija Marković",
+        ""
+      ],
+      [
+        "Višnja Đorđić",
+        ""
+      ],
+      [
+        "Tatjana Tubić",
+        ""
+      ],
+      [
+        "Milan Cvetković",
+        ""
+      ],
+      [
+        "Boris Popović",
+        ""
+      ]
+    ],
+    "source": "ORCID (public work record)",
+    "publicationDate": [
+      2025,
+      3,
+      0
+    ],
+    "authorsIncomplete": true,
+    "orcidWorkKeys": [
+      "0000-0002-2068-8442:193403729"
+    ],
+    "id": 98
+  },
+  {
+    "type": "article",
+    "title": "The effects of daily physical activity on fundamental motor skills: An assessment using the TGMD-2 test battery",
+    "year": 2025,
+    "venue": "58th International Congress of Anthropological Society of Serbia",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "wos": "",
+    "url": "https://orcid.org/0000-0002-2068-8442",
+    "lab": [
+      "lidija"
+    ],
+    "authors": [
+      [
+        "Boris Popović",
+        ""
+      ],
+      [
+        "Snežana Damjanović",
+        ""
+      ],
+      [
+        "Nataša Babić",
+        ""
+      ],
+      [
+        "Milan Cvetković",
+        ""
+      ],
+      [
+        "Višnja Đorđić",
+        ""
+      ],
+      [
+        "Lidija Marković",
+        ""
+      ],
+      [
+        "Tatjana Tubić",
+        ""
+      ]
+    ],
+    "source": "ORCID (public work record)",
+    "publicationDate": [
+      2025,
+      0,
+      0
+    ],
+    "authorsIncomplete": true,
+    "orcidWorkKeys": [
+      "0000-0002-2068-8442:193409181"
+    ],
+    "id": 99
+  },
+  {
+    "type": "article",
+    "title": "Gender differences in physical activity patterns among low educational level people",
+    "year": 2024,
+    "venue": "6th International Scientific Conference, Exercise and Quality of life",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "wos": "",
+    "url": "https://doi.org/10.1186/s12919-024-00297-y",
+    "lab": [
+      "lidija"
+    ],
+    "authors": [
+      [
+        "Vladimir Šipka",
+        ""
+      ],
+      [
+        "Stefan Maričić",
+        ""
+      ],
+      [
+        "Marko Kuridža",
+        ""
+      ],
+      [
+        "Lidija Marković",
+        ""
+      ],
+      [
+        "Damjan Jakšić",
+        ""
+      ]
+    ],
+    "source": "ORCID (public work record)",
+    "publicationDate": [
+      2024,
+      7,
+      19
+    ],
+    "authorsIncomplete": true,
+    "orcidWorkKeys": [
+      "0000-0002-2068-8442:193401809"
+    ],
+    "id": 100
+  },
+  {
+    "type": "article",
+    "title": "Psychometric properties of a Serbian version of the State-Trait Anxiety Inventory X-2",
+    "year": 2020,
+    "venue": "Exercise and Quality of Life",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "wos": "",
+    "url": "https://doi.org/10.31382/eqol.201202",
+    "lab": [
+      "stefan"
+    ],
+    "authors": [
+      [
+        "Stefan Maričić",
+        ""
+      ]
+    ],
+    "source": "ORCID (public work record)",
+    "publicationDate": [
+      2020,
+      11,
+      30
+    ],
+    "authorsIncomplete": true,
+    "orcidWorkKeys": [
+      "0000-0001-9580-6944:121960602"
+    ],
+    "orcidCitation": "Jakšić, D., Trbojević Jocić, J., Maričić, S., and Miçooğulları, O. (2020). Psychometric properties of a Serbian version of the state-trait anxiety inventory X-2. Exercise Quality Lif. 12, 13–22. doi: 10.31382/eqol.201202",
+    "orcidCitationType": "formatted-apa",
+    "id": 101
+  },
+  {
+    "type": "article",
+    "title": "Editorial: Physical exercise and metabolic health in children and adolescents",
+    "year": 2025,
+    "venue": "Frontiers in Medicine",
+    "volume": "12",
+    "issue": "",
+    "pages": "1558522",
+    "doi": "10.3389/fmed.2025.1558522",
+    "url": "https://doi.org/10.3389/fmed.2025.1558522",
+    "lab": [
+      "stevo"
+    ],
+    "authors": [
+      [
+        "Popovic",
+        "Stevo"
+      ],
+      [
+        "De Filippo",
+        "Gianpaolo"
+      ],
+      [
+        "Gonzalez-Galvez",
+        "Noelia"
+      ]
+    ],
+    "source": "ORCID/Crossref",
+    "publicationDate": [
+      2025,
+      0,
+      0
+    ],
+    "publisher": "Frontiers Media SA",
+    "wos": "WOS:001417907500001",
+    "orcidWorkKeys": [
+      "0000-0002-6633-3575:179927554"
+    ],
+    "id": 102
   }
 ];

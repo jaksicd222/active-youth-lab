@@ -15,8 +15,9 @@ const orcidStatus = {
       ],
       "selected": 10,
       "unresolved": [],
+      "incompleteAuthorIds": [],
       "state": "ok",
-      "checked": "2026-12-12T18:58:37+00:00"
+      "checked": "2026-12-12T19:08:27+00:00"
     },
     "tanja": {
       "ids": [
@@ -33,8 +34,9 @@ const orcidStatus = {
       ],
       "selected": 10,
       "unresolved": [],
+      "incompleteAuthorIds": [],
       "state": "ok",
-      "checked": "2026-12-12T18:58:38+00:00"
+      "checked": "2026-12-12T19:08:28+00:00"
     },
     "radenko": {
       "ids": [
@@ -44,15 +46,18 @@ const orcidStatus = {
         51,
         1,
         52,
+        91,
         53,
         54,
-        55,
-        56
+        55
       ],
       "selected": 10,
       "unresolved": [],
-      "state": "ok",
-      "checked": "2026-12-12T18:58:38+00:00"
+      "incompleteAuthorIds": [
+        91
+      ],
+      "state": "partial",
+      "checked": "2026-12-12T19:08:28+00:00"
     },
     "damjan": {
       "ids": [
@@ -61,62 +66,75 @@ const orcidStatus = {
         58,
         1,
         22,
+        92,
         59,
+        93,
         26,
-        60,
-        24
+        60
       ],
       "selected": 10,
-      "unresolved": [
-        "10.1186/s12919-024-00297-y"
+      "unresolved": [],
+      "incompleteAuthorIds": [
+        92,
+        93
       ],
       "state": "partial",
-      "checked": "2026-12-12T18:58:38+00:00"
+      "checked": "2026-12-12T19:08:29+00:00"
     },
     "darinka": {
       "ids": [
         61,
         62,
-        63,
         64,
         65,
         66,
         67,
         68,
+        94,
+        63,
         69
       ],
       "selected": 10,
-      "unresolved": [
-        "10.20944/preprints202505.1491.v1"
+      "unresolved": [],
+      "incompleteAuthorIds": [
+        94
       ],
       "state": "partial",
-      "checked": "2026-12-12T18:58:38+00:00"
+      "checked": "2026-12-12T19:08:30+00:00"
     },
     "lidija": {
       "ids": [
         1,
+        95,
+        96,
         31,
         30,
+        97,
+        98,
+        99,
         28,
-        32,
-        70,
-        33,
-        34,
-        36
+        100
       ],
       "selected": 10,
-      "unresolved": [
-        "10.1159/000520153"
+      "unresolved": [],
+      "incompleteAuthorIds": [
+        95,
+        96,
+        97,
+        98,
+        99,
+        100
       ],
       "state": "partial",
-      "checked": "2026-12-12T18:58:39+00:00"
+      "checked": "2026-12-12T19:08:32+00:00"
     },
     "milorad": {
       "ids": [],
       "selected": 0,
       "unresolved": [],
+      "incompleteAuthorIds": [],
       "state": "ok",
-      "checked": "2026-12-12T18:58:39+00:00",
+      "checked": "2026-12-12T19:08:32+00:00",
       "supplementalIds": [
         77,
         78,
@@ -131,12 +149,16 @@ const orcidStatus = {
         1,
         26,
         24,
-        23
+        23,
+        101
       ],
-      "selected": 5,
+      "selected": 6,
       "unresolved": [],
-      "state": "ok",
-      "checked": "2026-12-12T18:58:39+00:00"
+      "incompleteAuthorIds": [
+        101
+      ],
+      "state": "partial",
+      "checked": "2026-12-12T19:08:32+00:00"
     },
     "stevo": {
       "ids": [
@@ -145,23 +167,25 @@ const orcidStatus = {
         73,
         74,
         54,
-        75,
         53,
         76,
         55,
-        56
+        56,
+        102
       ],
       "selected": 10,
       "unresolved": [],
+      "incompleteAuthorIds": [],
       "state": "ok",
-      "checked": "2026-12-12T18:58:39+00:00"
+      "checked": "2026-12-12T19:08:33+00:00"
     },
     "selcuk": {
       "ids": [],
       "selected": 0,
       "unresolved": [],
+      "incompleteAuthorIds": [],
       "state": "ok",
-      "checked": "2026-12-12T18:58:39+00:00",
+      "checked": "2026-12-12T19:08:33+00:00",
       "supplementalIds": [
         81,
         82,
@@ -177,5 +201,5 @@ const orcidStatus = {
       "supplementalUnresolved": []
     }
   },
-  "lastRun": "2026-12-12T18:58:39+00:00"
+  "lastRun": "2026-12-12T19:08:33+00:00"
 };
