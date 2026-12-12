@@ -19635,5 +19635,775 @@ const publications = [
     ],
     "publisher": "Frontiers Media SA",
     "id": 76
+  },
+  {
+    "type": "article",
+    "title": "How University Students Assess Their Water Skills",
+    "year": 2022,
+    "venue": "Frontiers in Sports and Active Living",
+    "volume": "4",
+    "issue": "",
+    "pages": "887216",
+    "doi": "10.3389/fspor.2022.887216",
+    "url": "https://doi.org/10.3389/fspor.2022.887216",
+    "lab": [
+      "milorad"
+    ],
+    "authors": [
+      [
+        "Dimitrić",
+        "Goran"
+      ],
+      [
+        "Jakšić",
+        "Milorad"
+      ],
+      [
+        "Sadri",
+        "Filip"
+      ],
+      [
+        "Šajber",
+        "Dorica"
+      ],
+      [
+        "Kaurin",
+        "Tanja"
+      ],
+      [
+        "Zenić",
+        "Nataša"
+      ],
+      [
+        "Tabakova",
+        "Elena"
+      ]
+    ],
+    "source": "Verified DOI/Crossref",
+    "publicationDate": [
+      2022,
+      5,
+      20
+    ],
+    "publisher": "Frontiers Media SA",
+    "id": 77,
+    "verificationUrl": "https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2022.887216/full"
+  },
+  {
+    "type": "article",
+    "title": "Are swimming coaches ready to help injured young swimmers?",
+    "year": 2022,
+    "venue": "Biomedical Human Kinetics",
+    "volume": "14",
+    "issue": "1",
+    "pages": "61-66",
+    "doi": "10.2478/bhk-2022-0008",
+    "url": "https://doi.org/10.2478/bhk-2022-0008",
+    "lab": [
+      "milorad"
+    ],
+    "authors": [
+      [
+        "Dimitrić",
+        "Goran"
+      ],
+      [
+        "Jakšić",
+        "Milorad"
+      ],
+      [
+        "Sadri",
+        "Filip"
+      ],
+      [
+        "Zenić",
+        "Nataša"
+      ]
+    ],
+    "source": "Verified DOI/Crossref",
+    "publicationDate": [
+      2022,
+      1,
+      1
+    ],
+    "publisher": "Walter de Gruyter GmbH",
+    "id": 78,
+    "verificationUrl": "https://reference-global.com/article/10.2478/bhk-2022-0008?tab=authors"
+  },
+  {
+    "type": "article",
+    "title": "Personality Dimensions of Serbian Lifeguards",
+    "year": 2021,
+    "venue": "International Journal of Environmental Research and Public Health",
+    "volume": "18",
+    "issue": "24",
+    "pages": "12927",
+    "doi": "10.3390/ijerph182412927",
+    "url": "https://doi.org/10.3390/ijerph182412927",
+    "lab": [
+      "milorad"
+    ],
+    "authors": [
+      [
+        "Dimitrić",
+        "Goran"
+      ],
+      [
+        "Maksimović",
+        "Nebojša"
+      ],
+      [
+        "Tabakova",
+        "Elena"
+      ],
+      [
+        "Jakšić",
+        "Milorad"
+      ],
+      [
+        "Orlić",
+        "Dejan"
+      ],
+      [
+        "Sadiković",
+        "Selka"
+      ],
+      [
+        "Karaba-Jakovljević",
+        "Dea"
+      ],
+      [
+        "Zenić",
+        "Nataša"
+      ],
+      [
+        "Drid",
+        "Patrik"
+      ]
+    ],
+    "source": "Verified DOI/Crossref",
+    "publicationDate": [
+      2021,
+      12,
+      8
+    ],
+    "publisher": "MDPI AG",
+    "id": 79,
+    "verificationUrl": "https://pubmed.ncbi.nlm.nih.gov/34948537/"
+  },
+  {
+    "type": "article",
+    "title": "Improving motor fitness in primary school children through a school based intervention",
+    "year": 2017,
+    "venue": "Exercise and Quality of Life",
+    "volume": "9",
+    "issue": "2",
+    "pages": "25-30",
+    "doi": "10.31382/eqol.171204",
+    "url": "https://doi.org/10.31382/eqol.171204",
+    "lab": [
+      "milorad"
+    ],
+    "authors": [
+      [
+        "Blagojević",
+        "Milica"
+      ],
+      [
+        "Obradović",
+        "Borislav"
+      ],
+      [
+        "Radović",
+        "Zoran"
+      ],
+      [
+        "Đukić",
+        "Ivan"
+      ],
+      [
+        "Dimitrić",
+        "Goran"
+      ],
+      [
+        "Jakšić",
+        "Milorad"
+      ]
+    ],
+    "source": "Verified DOI/Crossref",
+    "publicationDate": [
+      2017,
+      7,
+      15
+    ],
+    "publisher": "Faculty of Sport and Physical Education, Novi Sad University",
+    "id": 80,
+    "verificationUrl": "https://eqoljournal.com/article/45"
+  },
+  {
+    "type": "article",
+    "title": "What do sports coaches actually know? Development and validation of physical and technical common content knowledge test packs",
+    "year": 2025,
+    "venue": "International Journal of Sports Science &amp; Coaching",
+    "volume": "20",
+    "issue": "6",
+    "pages": "2388-2396",
+    "doi": "10.1177/17479541251358190",
+    "url": "https://doi.org/10.1177/17479541251358190",
+    "lab": [
+      "selcuk"
+    ],
+    "authors": [
+      [
+        "Bilgiç",
+        "Mert"
+      ],
+      [
+        "Devrilmez",
+        "Erhan"
+      ],
+      [
+        "Rynne",
+        "Steven"
+      ],
+      [
+        "İnce",
+        "M Levent"
+      ],
+      [
+        "Güvenç",
+        "Alpay"
+      ],
+      [
+        "Akpınar",
+        "Selçuk"
+      ],
+      [
+        "Aktop",
+        "Abdurrahman"
+      ],
+      [
+        "Çetin Özdoğan",
+        "Emel"
+      ],
+      [
+        "Orhan",
+        "İlkay"
+      ],
+      [
+        "Özdemir",
+        "Özgür"
+      ],
+      [
+        "Özkaya",
+        "Y Gül"
+      ],
+      [
+        "Toktaş",
+        "Neşe"
+      ]
+    ],
+    "source": "Verified DOI/Crossref",
+    "publicationDate": [
+      2025,
+      7,
+      17
+    ],
+    "publisher": "SAGE Publications",
+    "id": 81,
+    "verificationUrl": "https://journals.sagepub.com/doi/10.1177/17479541251358190"
+  },
+  {
+    "type": "article",
+    "title": "An Examination of Volleyball's Impact on Lateralization and Motor Performance Based on the Proprioceptive Task in Female Children Aged 12 to 16",
+    "year": 2025,
+    "venue": "Türkiye Spor Bilimleri Dergisi",
+    "volume": "9",
+    "issue": "1",
+    "pages": "10-20",
+    "doi": "10.32706/tusbid.1692694",
+    "url": "https://doi.org/10.32706/tusbid.1692694",
+    "lab": [
+      "selcuk"
+    ],
+    "authors": [
+      [
+        "Gürlek",
+        "Emre Burak"
+      ],
+      [
+        "Akpınar",
+        "Selçuk"
+      ]
+    ],
+    "source": "Verified DOI/Crossref",
+    "publicationDate": [
+      2025,
+      6,
+      30
+    ],
+    "publisher": "Mersin Universitesi Beden Egitimi ve Spor Yuksekokulu",
+    "id": 82,
+    "verificationUrl": "https://dergipark.org.tr/en/pub/tusbid/article/1692694"
+  },
+  {
+    "type": "article",
+    "title": "Modifiable determinants of older adults’ physical activity and sedentary behavior in community and healthcare settings: a DE-PASS systematic review and meta-analysis",
+    "year": 2025,
+    "venue": "European Review of Aging and Physical Activity",
+    "volume": "22",
+    "issue": "1",
+    "pages": "9",
+    "doi": "10.1186/s11556-025-00373-y",
+    "url": "https://doi.org/10.1186/s11556-025-00373-y",
+    "lab": [
+      "selcuk"
+    ],
+    "authors": [
+      [
+        "Ciaccioni",
+        "Simone"
+      ],
+      [
+        "Compernolle",
+        "Sofie"
+      ],
+      [
+        "Lerfald",
+        "Maren"
+      ],
+      [
+        "Palumbo",
+        "Federico"
+      ],
+      [
+        "Fadda",
+        "Floriana"
+      ],
+      [
+        "Toma",
+        "Ginevra"
+      ],
+      [
+        "Akpinar",
+        "Selcuk"
+      ],
+      [
+        "Borodulin",
+        "Katja"
+      ],
+      [
+        "Caglar",
+        "Emine"
+      ],
+      [
+        "Cardon",
+        "Greet"
+      ],
+      [
+        "Celen",
+        "Murat Cenk"
+      ],
+      [
+        "Cieślińska-Świder",
+        "Joanna"
+      ],
+      [
+        "Cortis",
+        "Cristina"
+      ],
+      [
+        "Di Credico",
+        "Andrea"
+      ],
+      [
+        "Emirzeoğlu",
+        "Murat"
+      ],
+      [
+        "Fusco",
+        "Andrea"
+      ],
+      [
+        "Gallardo Gómez",
+        "Daniel"
+      ],
+      [
+        "Hagen",
+        "Linn Marita"
+      ],
+      [
+        "Karaca",
+        "Ayda"
+      ],
+      [
+        "Khudair",
+        "Mohammed"
+      ],
+      [
+        "De Maio",
+        "Marianna"
+      ],
+      [
+        "Mork",
+        "Paul Jarle"
+      ],
+      [
+        "Oddi",
+        "Livia"
+      ],
+      [
+        "Sakalidis",
+        "Kandianos Emmanouil"
+      ],
+      [
+        "Sandu",
+        "Petru"
+      ],
+      [
+        "Turhan",
+        "Sevil"
+      ],
+      [
+        "Wang",
+        "Wei"
+      ],
+      [
+        "Yargıç",
+        "Melda Pelin"
+      ],
+      [
+        "Zotcheva",
+        "Ekaterina"
+      ],
+      [
+        "Capranica",
+        "Laura"
+      ],
+      [
+        "MacDonncha",
+        "Ciaran"
+      ],
+      [
+        "Ernstsen",
+        "Linda"
+      ]
+    ],
+    "source": "Verified DOI/Crossref",
+    "publicationDate": [
+      2025,
+      5,
+      24
+    ],
+    "publisher": "Springer Science and Business Media LLC",
+    "id": 83,
+    "verificationUrl": "https://pubmed.ncbi.nlm.nih.gov/40413376/"
+  },
+  {
+    "type": "article",
+    "title": "Equine-Assisted-Psychotherapy in Youth Exposed to Adverse Childhood Experiences or Psychological Trauma: A Scoping Review",
+    "year": 2025,
+    "venue": "HETI Journal: International Research and Practice",
+    "volume": "24",
+    "issue": "1",
+    "pages": "15-27",
+    "doi": "10.58862/nrfw2470",
+    "url": "https://doi.org/10.58862/nrfw2470",
+    "lab": [
+      "selcuk"
+    ],
+    "authors": [
+      [
+        "Pereira-Figueiredo",
+        "Inês"
+      ],
+      [
+        "Akpınar",
+        "Selçuk"
+      ],
+      [
+        "Özcan",
+        "Kürşat"
+      ],
+      [
+        "Sancho-Sanchez",
+        "Consuelo"
+      ]
+    ],
+    "source": "Verified DOI/Crossref",
+    "publicationDate": [
+      2025,
+      4,
+      10
+    ],
+    "publisher": "The Federation of Horses in Education and Therapy International A.I.S.B.L.",
+    "id": 84,
+    "verificationUrl": "https://biz.nevsehir.edu.tr/sakpinar/en"
+  },
+  {
+    "type": "article",
+    "title": "Effect of 12-week traditional archery on motor performances and quality of life of adolescents with mild intellectual disability",
+    "year": 2024,
+    "venue": "International Journal of Developmental Disabilities",
+    "volume": "72",
+    "issue": "8",
+    "pages": "1879-1894",
+    "doi": "10.1080/20473869.2024.2436476",
+    "url": "https://doi.org/10.1080/20473869.2024.2436476",
+    "lab": [
+      "selcuk"
+    ],
+    "authors": [
+      [
+        "Beyaz",
+        "Özkan"
+      ],
+      [
+        "Akpınar",
+        "Selçuk"
+      ],
+      [
+        "Demirhan",
+        "Gıyasettin"
+      ]
+    ],
+    "source": "Verified DOI/Crossref",
+    "publicationDate": [
+      2024,
+      12,
+      9
+    ],
+    "publisher": "Informa UK Limited",
+    "id": 85,
+    "verificationUrl": "https://biz.nevsehir.edu.tr/sakpinar/en"
+  },
+  {
+    "type": "article",
+    "title": "The relationship between attitude toward physical activity and weight gain in children and young adolescence",
+    "year": 2024,
+    "venue": "Frontiers in Pediatrics",
+    "volume": "12",
+    "issue": "",
+    "pages": "1300613",
+    "doi": "10.3389/fped.2024.1300613",
+    "url": "https://doi.org/10.3389/fped.2024.1300613",
+    "lab": [
+      "selcuk"
+    ],
+    "authors": [
+      [
+        "Özer",
+        "Ömer"
+      ],
+      [
+        "Uyhan",
+        "Osman"
+      ],
+      [
+        "Devrilmez",
+        "Erhan"
+      ],
+      [
+        "Orhan",
+        "İlkay"
+      ],
+      [
+        "Bilgiç",
+        "Mert"
+      ],
+      [
+        "Uğurlu",
+        "Alkan"
+      ],
+      [
+        "Tabak",
+        "Ekrem Yasin"
+      ],
+      [
+        "Yüksel",
+        "Oğuzhan"
+      ],
+      [
+        "Şentürk",
+        "Aydın"
+      ],
+      [
+        "Karakullukçu",
+        "Ayla"
+      ],
+      [
+        "Eler",
+        "Nebahat"
+      ],
+      [
+        "Özcan",
+        "Kürşat"
+      ],
+      [
+        "Akpınar",
+        "Selçuk"
+      ]
+    ],
+    "source": "Verified DOI/Crossref",
+    "publicationDate": [
+      2024,
+      5,
+      7
+    ],
+    "publisher": "Frontiers Media SA",
+    "id": 86,
+    "verificationUrl": "https://biz.nevsehir.edu.tr/sakpinar/en"
+  },
+  {
+    "type": "article",
+    "title": "Effects of Short-Term Novice Archery Training on Reaching Movement Performance and Interlimb Asymmetries",
+    "year": 2023,
+    "venue": "Journal of Motor Behavior",
+    "volume": "56",
+    "issue": "1",
+    "pages": "78-90",
+    "doi": "10.1080/00222895.2023.2245352",
+    "url": "https://doi.org/10.1080/00222895.2023.2245352",
+    "lab": [
+      "selcuk"
+    ],
+    "authors": [
+      [
+        "Beyaz",
+        "Ozkan"
+      ],
+      [
+        "Eyraud",
+        "Virginie"
+      ],
+      [
+        "Demirhan",
+        "Gıyasettin"
+      ],
+      [
+        "Akpinar",
+        "Selcuk"
+      ],
+      [
+        "Przybyla",
+        "Andrzej"
+      ]
+    ],
+    "source": "Verified DOI/Crossref",
+    "publicationDate": [
+      2023,
+      8,
+      16
+    ],
+    "publisher": "Informa UK Limited",
+    "id": 87,
+    "verificationUrl": "https://biz.nevsehir.edu.tr/sakpinar/en"
+  },
+  {
+    "type": "article",
+    "title": "15-17 Yaş Arası Spor Yapan ve Yapmayan Bireylerin Fiziksel Uygunluk Düzeylerinin Lateralizasyon Açısından Karşılaştırılması",
+    "year": 2023,
+    "venue": "Türkiye Spor Bilimleri Dergisi",
+    "volume": "7",
+    "issue": "2",
+    "pages": "82-92",
+    "doi": "10.32706/tusbid.1293035",
+    "url": "https://doi.org/10.32706/tusbid.1293035",
+    "lab": [
+      "selcuk"
+    ],
+    "authors": [
+      [
+        "ÖZBAY",
+        "Muhammet"
+      ],
+      [
+        "AKPINAR",
+        "Selçuk"
+      ]
+    ],
+    "source": "Verified DOI/Crossref",
+    "publicationDate": [
+      2023,
+      12,
+      31
+    ],
+    "publisher": "Mersin Universitesi Beden Egitimi ve Spor Yuksekokulu",
+    "id": 88,
+    "verificationUrl": "https://dergipark.org.tr/tr/pub/tusbid/article/1293035"
+  },
+  {
+    "type": "article",
+    "title": "Asymmetry of max grip force and max rate of grip force development among adolescents with and without intellectual disability",
+    "year": 2022,
+    "venue": "International Journal of Developmental Disabilities",
+    "volume": "70",
+    "issue": "3",
+    "pages": "375-381",
+    "doi": "10.1080/20473869.2022.2093083",
+    "url": "https://doi.org/10.1080/20473869.2022.2093083",
+    "lab": [
+      "selcuk"
+    ],
+    "authors": [
+      [
+        "Akpinar",
+        "Selcuk"
+      ]
+    ],
+    "source": "Verified DOI/Crossref",
+    "publicationDate": [
+      2022,
+      7,
+      5
+    ],
+    "publisher": "Informa UK Limited",
+    "id": 89,
+    "verificationUrl": "https://biz.nevsehir.edu.tr/sakpinar/en"
+  },
+  {
+    "type": "article",
+    "title": "Reaction time asymmetries provide insight into mechanisms underlying dominant and non-dominant hand selection",
+    "year": 2022,
+    "venue": "Experimental Brain Research",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "10.1007/s00221-022-06451-2",
+    "url": "https://doi.org/10.1007/s00221-022-06451-2",
+    "lab": [
+      "selcuk"
+    ],
+    "authors": [
+      [
+        "Dexheimer",
+        "Brooke"
+      ],
+      [
+        "Przybyla",
+        "Andrzej"
+      ],
+      [
+        "Murphy",
+        "Terrence E."
+      ],
+      [
+        "Akpinar",
+        "Selcuk"
+      ],
+      [
+        "Sainburg",
+        "Robert"
+      ]
+    ],
+    "source": "Verified DOI/Crossref",
+    "publicationDate": [
+      2022,
+      9,
+      6
+    ],
+    "publisher": "Springer Science and Business Media LLC",
+    "id": 90,
+    "verificationUrl": "https://biz.nevsehir.edu.tr/sakpinar/en"
   }
 ];
