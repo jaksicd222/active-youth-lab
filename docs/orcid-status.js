@@ -17,7 +17,7 @@ const orcidStatus = {
       "unresolved": [],
       "incompleteAuthorIds": [],
       "state": "ok",
-      "checked": "2026-12-12T19:08:27+00:00"
+      "checked": "2026-12-12T19:17:12+00:00"
     },
     "tanja": {
       "ids": [
@@ -36,7 +36,7 @@ const orcidStatus = {
       "unresolved": [],
       "incompleteAuthorIds": [],
       "state": "ok",
-      "checked": "2026-12-12T19:08:28+00:00"
+      "checked": "2026-12-12T19:17:12+00:00"
     },
     "radenko": {
       "ids": [
@@ -57,7 +57,7 @@ const orcidStatus = {
         91
       ],
       "state": "partial",
-      "checked": "2026-12-12T19:08:28+00:00"
+      "checked": "2026-12-12T19:17:12+00:00"
     },
     "damjan": {
       "ids": [
@@ -79,7 +79,7 @@ const orcidStatus = {
         93
       ],
       "state": "partial",
-      "checked": "2026-12-12T19:08:29+00:00"
+      "checked": "2026-12-12T19:17:12+00:00"
     },
     "darinka": {
       "ids": [
@@ -100,7 +100,7 @@ const orcidStatus = {
         94
       ],
       "state": "partial",
-      "checked": "2026-12-12T19:08:30+00:00"
+      "checked": "2026-12-12T19:17:13+00:00"
     },
     "lidija": {
       "ids": [
@@ -126,7 +126,7 @@ const orcidStatus = {
         100
       ],
       "state": "partial",
-      "checked": "2026-12-12T19:08:32+00:00"
+      "checked": "2026-12-12T19:17:13+00:00"
     },
     "milorad": {
       "ids": [],
@@ -134,7 +134,7 @@ const orcidStatus = {
       "unresolved": [],
       "incompleteAuthorIds": [],
       "state": "ok",
-      "checked": "2026-12-12T19:08:32+00:00",
+      "checked": "2026-12-12T19:17:14+00:00",
       "supplementalIds": [
         77,
         78,
@@ -158,7 +158,7 @@ const orcidStatus = {
         101
       ],
       "state": "partial",
-      "checked": "2026-12-12T19:08:32+00:00"
+      "checked": "2026-12-12T19:17:14+00:00"
     },
     "stevo": {
       "ids": [
@@ -177,7 +177,7 @@ const orcidStatus = {
       "unresolved": [],
       "incompleteAuthorIds": [],
       "state": "ok",
-      "checked": "2026-12-12T19:08:33+00:00"
+      "checked": "2026-12-12T19:17:14+00:00"
     },
     "selcuk": {
       "ids": [],
@@ -185,7 +185,7 @@ const orcidStatus = {
       "unresolved": [],
       "incompleteAuthorIds": [],
       "state": "ok",
-      "checked": "2026-12-12T19:08:33+00:00",
+      "checked": "2026-12-12T19:17:14+00:00",
       "supplementalIds": [
         81,
         82,
@@ -201,5 +201,5 @@ const orcidStatus = {
       "supplementalUnresolved": []
     }
   },
-  "lastRun": "2026-12-12T19:08:33+00:00"
+  "lastRun": "2026-12-12T19:17:14+00:00"
 };
