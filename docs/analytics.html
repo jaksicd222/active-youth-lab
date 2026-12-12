@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Research Analytics | Active Youth Lab</title>
+<meta name="description" content="Explore publication activity and co-authorship in the Active Youth Lab catalogue.">
+<meta name="theme-color" content="#f7fbff">
+<meta property="og:title" content="Research Analytics | Active Youth Lab">
+<meta property="og:description" content="Explore publication activity and co-authorship in the Active Youth Lab catalogue.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/active-youth-lab.jpg">
+<link rel="icon" href="assets/ay.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/ay.png">
+<link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<script defer src="site.js"></script>
+<script defer src="publications-data.js"></script>
+<script defer src="orcid-status.js"></script>
+<link rel="stylesheet" href="analytics.css">
+<script defer src="analytics-core.js"></script>
+<script defer src="analytics.js"></script>
+</head>
+<body class="page-analytics">
+<a class="skip" href="#content">Skip to content</a>
+<header class="top">
+ <div class="wrap bar">
+ <a class="brand" href="index.html" aria-label="Active Youth Lab home">
+  <img width="46" height="46" src="assets/ay.png" alt="">
+  <span>Active Youth Lab<small>Physical Activity • Health • Positive Youth Development</small></span>
+ </a>
+ <button type="button" class="menu" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><svg class="ic ic-menu" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18M3 12h18M3 19h18"/></svg><svg class="ic ic-close" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
+ <nav id="nav" aria-label="Main"><a href="index.html">About</a>
+<a href="research.html">Research</a>
+<a href="publications.html">Publications</a>
+<a href="analytics.html" aria-current="page">Analytics</a>
+<a href="team.html">Team</a>
+<a href="news.html">News</a>
+<a href="contact.html">Contact</a>
+</nav>
+ </div>
+</header>
+<main id="content" class="wrap analytics" tabindex="-1">
+<section class="analytics-lead"><div><span class="label">Research intelligence</span><h1>Research Analytics</h1><p>Explore publication activity, research outlets and collaboration across the Active Youth Lab catalogue.</p></div><div class="lead-actions"><a class="btn secondary" href="publications.html">Browse publications</a><button type="button" class="btn primary" id="download-analytics">Download CSV</button></div></section>
+<aside class="analytics-note"><strong>Scope of the data</strong><p>Selected publications and DOI-linked records retrieved from public ORCID profiles. This is a catalogue-based analysis, not a complete career bibliography or a measure of research quality. A publication is counted once in totals and once for each linked researcher in individual counts.</p><p id="analytics-sync">Checking catalogue synchronization status…</p></aside>
+<form id="analytics-filters" class="analytics-filters" aria-label="Analytics filters"><label>Researcher<select id="a-author"><option value="">All researchers</option></select></label><label>From year<select id="a-from"></select></label><label>To year<select id="a-to"></select></label><label>Publication type<select id="a-type"><option value="">All types</option><option value="article">Articles</option><option value="book">Books</option><option value="chapter">Book chapters</option></select></label><button class="btn secondary" type="reset">Reset</button></form>
+<p id="analytics-result" role="status" aria-live="polite"></p>
+<section id="analytics-kpis" class="analytics-kpis" aria-label="Key indicators"></section>
+<div class="analytics-grid"><section class="panel analytic-panel"><div class="analytic-heading"><div><span class="label green">Activity</span><h2>Publications by year</h2></div><span id="year-total" class="mini-note"></span></div><div id="annual-chart" class="annual-chart"></div><p class="mini-note">Publication year as recorded in the catalogue. Zero-count years are retained.</p></section>
+<section class="panel analytic-panel"><div class="analytic-heading"><div><span class="label">Output</span><h2>Publication types</h2></div></div><div id="type-chart" class="horizontal-chart"></div><h3 class="subheading">Leading journal and article outlets</h3><div id="venue-chart" class="horizontal-chart"></div><p class="mini-note">Up to ten outlets, grouped by normalized catalogue title; article records only.</p></section></div>
+<section class="panel analytic-panel researcher-panel"><div class="analytic-heading"><div><span class="label">People</span><h2>Researcher activity</h2></div><span class="mini-note">Full counting</span></div><div class="table-scroll"><table><caption class="sr">Publication counts for each researcher within the selected filters</caption><thead><tr><th scope="col">Researcher</th><th scope="col">Publications</th><th scope="col">DOI</th><th scope="col">Shared works</th><th scope="col">ORCID check*</th></tr></thead><tbody id="researcher-table"></tbody></table></div><p class="mini-note">*Latest ORCID check is profile-wide, independent of the active filters. Zero records do not imply zero career publications.</p></section>
+<div class="analytics-grid network-grid"><section class="panel analytic-panel"><div class="analytic-heading"><div><span class="label green">Collaboration</span><h2>Co-authorship network</h2></div></div><p class="mini-note">Nodes represent the ten registered researchers; node size reflects catalogue count. Edge thickness reflects shared records. Select a node to filter the dashboard.</p><div id="network-chart"></div><p id="network-note" class="mini-note"></p></section><section class="panel analytic-panel"><div class="analytic-heading"><div><span class="label">Connections</span><h2>Shared publications</h2></div></div><p class="mini-note">Select a researcher pair to see the publications linking them.</p><div id="pair-list" class="pair-list"></div><div id="pair-works" aria-live="polite"></div></section></div>
+<details class="panel analytic-panel method-note"><summary>Methods and interpretation</summary><p>All statistics use unique catalogue record IDs. DOI coverage is the proportion of selected records with a DOI. A shared publication contains two or more registered researchers in its catalogue author links, including group-author contributions. Pairwise edges use full counting, so one record may contribute to multiple edges. External authors outside the registered group are not mapped. Counts are descriptive and do not measure citation impact, journal quality or individual contributions. ORCID metadata may be incomplete; the dashboard does not estimate h-index, impact factor or citation totals.</p></details>
+</main>
+<footer><div class="wrap footer-content"><span>Copyright © 2026 &nbsp; | &nbsp; Active Youth Lab</span><span>by D. Jakšić</span><a href="mailto:damjan.jaksic@fsfvns.edu.rs">damjan.jaksic@fsfvns.edu.rs</a></div></footer>
+</body>
+</html>

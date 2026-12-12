@@ -1,0 +1,8 @@
+const {test}=require('node:test');const assert=require('node:assert/strict');const {summarize,csv}=require('../docs/analytics-core.js');
+const people={a:['A','One'],b:['B','Two'],c:['C','Three']};const rows=[{id:1,year:2024,type:'article',venue:'Journal A',title:'One',doi:'10.1234/a',lab:['a','b','a']},{id:2,year:2026,type:'article',venue:'journal  A',title:'Two',doi:'',lab:['b']},{id:3,year:2026,type:'book',venue:'Publisher',title:'=formula',doi:'10.1234/c',lab:['a','b','c']}];
+test('unique totals, DOI, and shared records',()=>{const x=summarize([...rows,rows[0]],people);assert.equal(x.total,3);assert.equal(x.doiCount,2);assert.equal(x.shared,2);assert.equal(x.people.find(p=>p.key==='a').n,2);});
+test('all year bins and normalized article outlets',()=>{const x=summarize(rows,people);assert.deepEqual(x.annual.map(y=>y.n),[1,0,2]);assert.equal(x.venues.length,1);assert.equal(x.venues[0].n,2);});
+test('pair weights and shared publication list',()=>{const x=summarize(rows,people);assert.equal(x.pairs.length,3);assert.equal(x.pairs[0].n,2);assert.deepEqual(x.pairs[0].works.map(p=>p.id),[1,3]);});
+test('combined filters and zero-count researchers',()=>{const x=summarize(rows,people,{author:'a',from:2026,to:2026,type:'book'});assert.equal(x.total,1);assert.equal(x.people.length,3);const y=summarize(rows,people,{type:'chapter'});assert.equal(y.total,0);assert.equal(y.pairs.length,0);});
+test('CSV includes filtered records and neutralizes formula prefixes',()=>{const x=summarize(rows,people,{type:'book'});const s=csv(x,people);assert.match(s,/"'=formula"/);assert.doesNotMatch(s,/Journal A/);assert.equal(s.split('\r\n').length,2);});
+test('empty catalogue safe',()=>{const x=summarize([],people);assert.equal(x.total,0);assert.deepEqual(x.annual,[]);});

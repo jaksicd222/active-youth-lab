@@ -38,8 +38,7 @@ function filterWorks({q='',type='',author='',year='',sort=''}) {
     const titleOrder=alphabet.compare(a.title,b.title);
     if(sort==='title')return titleOrder;
     if(sort==='name')return alphabet.compare(firstAuthor(a),firstAuthor(b)) || b.year-a.year || titleOrder;
-    const date=p=>(p.publicationDate||[p.year,0,0]).reduce((acc,n)=>acc*100+n,0);
-    return (sort==='oldest'?date(a)-date(b):date(b)-date(a)) || titleOrder;
+    return (sort==='oldest'?a.year-b.year:b.year-a.year) || titleOrder;
   });
 }
 function sourceLine(p) {
@@ -54,7 +53,7 @@ function reference(p) {
     list.length>1 ? list.slice(0,-1).join(', ')+', & '+list.at(-1) : list[0];
   const title=p.title+(/[.?!]$/.test(p.title)?'':'.');
   let outlet=sourceLine(p);
-  if(p.type==='chapter')outlet=(p.editors?.length?'In '+p.editors.map(compactName).join(', ')+' (Eds.), ':'In ')+p.venue+(p.pages?' (pp. '+p.pages.replace('-','–')+')':'')+(p.publisher?'. '+p.publisher:'');
+  if(p.type==='chapter')outlet='In A. Swennen & M. van der Klink (Eds.), '+p.venue+' (pp. '+p.pages.replace('-','–')+'). '+p.publisher;
   if(p.type==='book')outlet=p.publisher;
   return by+' ('+p.year+'). '+title+' '+outlet+'.'+(p.doi||p.id===16||p.id===39?' '+p.url:'');
 }

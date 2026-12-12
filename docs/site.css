@@ -339,3 +339,15 @@ dialog[open] .seal,.partner .seal{animation:stamp .76s ease-out both}
  #nav{gap:1.03rem;font-size:.95rem}
  .brand small{display:none}
 }
+
+/* Analytics navigation: keep seven items comfortable at intermediate widths. */
+@media (min-width:46.01rem) and (max-width:70rem){
+ .brand small{display:none}
+ #nav{gap:clamp(.55rem,1.25vw,1.15rem);font-size:.91rem}
+}
+@media (min-width:46.01rem) and (max-width:52rem){
+ #nav{gap:.65rem;font-size:.84rem}
+ .brand{font-size:.94rem;gap:.5rem}
+ .brand img{width:2.2rem}
+ .bar{gap:.6rem}
+}
