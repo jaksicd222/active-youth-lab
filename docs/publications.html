@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Publications | Active Youth Lab</title>
+<meta name="description" content="Search selected publications by Active Youth Lab members and collaborators. Filter by author, publication year and type.">
+<meta name="theme-color" content="#f7fbff">
+<meta property="og:title" content="Publications | Active Youth Lab">
+<meta property="og:description" content="Search selected publications by Active Youth Lab members and collaborators. Filter by author, publication year and type.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/active-youth-lab.jpg">
+<link rel="icon" href="assets/ay.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/ay.png">
+<link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<script defer src="site.js"></script>
+<link rel="stylesheet" href="publications.css">
+<script defer src="publications-data.js"></script>
+<script defer src="collaboration-index.js"></script>
+<script defer src="publications.js"></script>
+</head>
+<body class="page-publications">
+<a class="skip" href="#content">Skip to content</a>
+<header class="top">
+ <div class="wrap bar">
+ <a class="brand" href="index.html" aria-label="Active Youth Lab home">
+  <img width="46" height="46" src="assets/ay.png" alt="">
+  <span>Active Youth Lab<small>Physical Activity • Health • Positive Youth Development</small></span>
+ </a>
+ <button type="button" class="menu" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><svg class="ic ic-menu" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18M3 12h18M3 19h18"/></svg><svg class="ic ic-close" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
+ <nav id="nav" aria-label="Main"><a href="index.html">About</a>
+<a href="research.html">Research</a>
+<a href="publications.html" aria-current="page">Publications</a>
+<a href="team.html">Team</a>
+<a href="news.html">News</a>
+<a href="contact.html">Contact</a>
+</nav>
+ </div>
+</header>
+<main id="content" class="wrap catalog" tabindex="-1">
+ <section class="catalog-lead" aria-label="Collection overview">
+   <div>
+    <span class="label">Research collection</span>
+    <h1>Publications</h1>
+    <p>Selected work by Active Youth Lab members and collaborators.</p>
+   </div>
+   <figure id="history" aria-label="Publications by year">
+    <figcaption><strong>Publications by year</strong><span id="year-inspect"></span></figcaption>
+    <div id="histogram"></div>
+   </figure>
+ </section>
+ <form id="filters" role="search" aria-label="Find publications">
+  <div class="query"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="7.4"/><path d="m16.4 16.4 4.8 4.8"/></svg>
+  <input id="query" type="search" placeholder="Title, author, journal or DOI" autocomplete="off" spellcheck="false" aria-label="Search by title, author, journal or DOI"></div>
+  <label class="select-wrap"><span class="sr">Lab author</span><select id="author"><option value="">All lab authors</option></select></label>
+  <label class="select-wrap"><span class="sr">Publication year</span><select id="year"><option value="">All years</option></select></label>
+  <label class="select-wrap"><span class="sr">Publication type</span><select id="type"><option value="">All types</option><option value="article">Articles</option><option value="book">Books</option><option value="chapter">Chapters</option></select></label>
+  <button type="reset" id="reset"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5v5h5M4 10a8.2 8.2 0 1 1 .9 6"/></svg>Reset</button>
+ </form>
+ <div id="results-top">
+  <h2 id="results-count" aria-live="polite" aria-atomic="true" tabindex="-1">Publications</h2>
+  <div class="result-tools">
+   <label class="select-wrap"><span class="sr">Sort publications</span><select id="sort"><option value="">Newest first</option><option value="oldest">Oldest first</option><option value="title">Title A to Z</option><option value="name">First author</option></select></label>
+   <div class="download-tools"><button type="button" id="export" class="primary" aria-expanded="false" aria-controls="export-menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 1 1 1h14q1 0 1-1v-4"/></svg>Export</button>
+   <div id="export-menu" hidden><strong id="export-count"></strong><button type="button" data-export="ris">RIS <small>Zotero, EndNote</small></button><button type="button" data-export="bib">BibTeX <small>LaTeX</small></button><button type="button" data-export="csv">CSV <small>Spreadsheet</small></button></div></div>
+  </div>
+ </div>
+ <noscript><p>Enable JavaScript to search the collection. You can also read selected references in the <a class="textlink" href="team.html">team profiles</a>.</p></noscript>
+ <div id="results"></div>
+ <nav id="pages" aria-label="Publication pages"></nav>
+ <details class="collection-note"><summary>About this collection</summary>
+  <p>These are selected works listed in the lab’s public CVs. A publication appears once even when several team members contributed to it. The collection covers work throughout their careers. It does not measure annual output of the lab.</p>
+  <p>Search covers titles, journals, identifiers and authors, including collaborators. The lab author filter lists people from the team pages who appear in this collection. For group publications, it includes named contributors in the Crossref record. The citation retains the group byline.</p>
+  <p>Years follow the journal issue or the recommended book citation where available. Details show differences between online and issue dates. The chart shows the results across all years before you select a particular year.</p>
+ </details>
+ <dialog id="citation" aria-labelledby="cite-title">
+   <button type="button" data-close class="close" aria-label="Close citation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12m0-12L6 18"/></svg></button>
+   <div id="cite-body"><h2 id="cite-title">Publication details</h2></div>
+ </dialog>
+</main>
+
+<footer><div class="wrap footer-content"><span>Copyright © 2026 &nbsp; | &nbsp; Active Youth Lab</span><span>by D. Jakšić</span><a href="mailto:damjan.jaksic@fsfvns.edu.rs">damjan.jaksic@fsfvns.edu.rs</a></div></footer>
+</body>
+</html>
