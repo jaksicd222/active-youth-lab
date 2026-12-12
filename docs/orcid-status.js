@@ -16,7 +16,7 @@ const orcidStatus = {
       "selected": 10,
       "unresolved": [],
       "state": "ok",
-      "checked": "2026-12-12T18:50:55+00:00"
+      "checked": "2026-12-12T18:58:37+00:00"
     },
     "tanja": {
       "ids": [
@@ -34,7 +34,7 @@ const orcidStatus = {
       "selected": 10,
       "unresolved": [],
       "state": "ok",
-      "checked": "2026-12-12T18:50:56+00:00"
+      "checked": "2026-12-12T18:58:38+00:00"
     },
     "radenko": {
       "ids": [
@@ -52,7 +52,7 @@ const orcidStatus = {
       "selected": 10,
       "unresolved": [],
       "state": "ok",
-      "checked": "2026-12-12T18:50:56+00:00"
+      "checked": "2026-12-12T18:58:38+00:00"
     },
     "damjan": {
       "ids": [
@@ -71,7 +71,7 @@ const orcidStatus = {
         "10.1186/s12919-024-00297-y"
       ],
       "state": "partial",
-      "checked": "2026-12-12T18:50:56+00:00"
+      "checked": "2026-12-12T18:58:38+00:00"
     },
     "darinka": {
       "ids": [
@@ -90,7 +90,7 @@ const orcidStatus = {
         "10.20944/preprints202505.1491.v1"
       ],
       "state": "partial",
-      "checked": "2026-12-12T18:50:57+00:00"
+      "checked": "2026-12-12T18:58:38+00:00"
     },
     "lidija": {
       "ids": [
@@ -109,14 +109,14 @@ const orcidStatus = {
         "10.1159/000520153"
       ],
       "state": "partial",
-      "checked": "2026-12-12T18:50:57+00:00"
+      "checked": "2026-12-12T18:58:39+00:00"
     },
     "milorad": {
       "ids": [],
       "selected": 0,
       "unresolved": [],
       "state": "ok",
-      "checked": "2026-12-12T18:50:57+00:00",
+      "checked": "2026-12-12T18:58:39+00:00",
       "supplementalIds": [
         77,
         78,
@@ -136,7 +136,7 @@ const orcidStatus = {
       "selected": 5,
       "unresolved": [],
       "state": "ok",
-      "checked": "2026-12-12T18:50:57+00:00"
+      "checked": "2026-12-12T18:58:39+00:00"
     },
     "stevo": {
       "ids": [
@@ -154,14 +154,14 @@ const orcidStatus = {
       "selected": 10,
       "unresolved": [],
       "state": "ok",
-      "checked": "2026-12-12T18:50:57+00:00"
+      "checked": "2026-12-12T18:58:39+00:00"
     },
     "selcuk": {
       "ids": [],
       "selected": 0,
       "unresolved": [],
       "state": "ok",
-      "checked": "2026-12-12T18:50:57+00:00",
+      "checked": "2026-12-12T18:58:39+00:00",
       "supplementalIds": [
         81,
         82,
@@ -177,5 +177,5 @@ const orcidStatus = {
       "supplementalUnresolved": []
     }
   },
-  "lastRun": "2026-12-12T18:50:57+00:00"
+  "lastRun": "2026-12-12T18:58:39+00:00"
 };
