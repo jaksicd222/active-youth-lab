@@ -1,0 +1,20 @@
+{
+  "milorad": [
+    {"doi":"10.3389/fspor.2022.887216","evidence":"https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2022.887216/full"},
+    {"doi":"10.2478/bhk-2022-0008","evidence":"https://reference-global.com/article/10.2478/bhk-2022-0008?tab=authors"},
+    {"doi":"10.3390/ijerph182412927","evidence":"https://pubmed.ncbi.nlm.nih.gov/34948537/"},
+    {"doi":"10.31382/eqol.171204","evidence":"https://eqoljournal.com/article/45"}
+  ],
+  "selcuk": [
+    {"doi":"10.1177/17479541251358190","evidence":"https://journals.sagepub.com/doi/10.1177/17479541251358190"},
+    {"doi":"10.32706/tusbid.1692694","evidence":"https://dergipark.org.tr/en/pub/tusbid/article/1692694"},
+    {"doi":"10.1186/s11556-025-00373-y","evidence":"https://pubmed.ncbi.nlm.nih.gov/40413376/"},
+    {"doi":"10.58862/nrfw2470","evidence":"https://biz.nevsehir.edu.tr/sakpinar/en"},
+    {"doi":"10.1080/20473869.2024.2436476","evidence":"https://biz.nevsehir.edu.tr/sakpinar/en"},
+    {"doi":"10.3389/fped.2024.1300613","evidence":"https://biz.nevsehir.edu.tr/sakpinar/en"},
+    {"doi":"10.1080/00222895.2023.2245352","evidence":"https://biz.nevsehir.edu.tr/sakpinar/en"},
+    {"doi":"10.32706/tusbid.1293035","evidence":"https://dergipark.org.tr/tr/pub/tusbid/article/1293035"},
+    {"doi":"10.1080/20473869.2022.2093083","evidence":"https://biz.nevsehir.edu.tr/sakpinar/en"},
+    {"doi":"10.1007/s00221-022-06451-2","evidence":"https://biz.nevsehir.edu.tr/sakpinar/en"}
+  ]
+}

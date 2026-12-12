@@ -4,6 +4,7 @@ import json
 import os
 import re
 import time
+import unicodedata
 from pathlib import Path
 from urllib.request import Request, urlopen
 from urllib.parse import quote
@@ -88,6 +89,12 @@ def metadata(doi, date):
     msg = get_json('https://api.crossref.org/works/' + quote(doi, safe=''))['message']
     if doi_key(msg.get('DOI')) != doi:
         raise ValueError('DOI mismatch')
+    if date is None:
+        raw = (msg.get('published') or msg.get('published-online') or msg.get('published-print') or msg.get('issued') or {}).get('date-parts', [])
+        parts = list(raw[0]) if raw else []
+        date = tuple((parts + [0, 0, 0])[:3])
+        if not 1000 <= date[0] <= dt.date.today().year:
+            raise ValueError('missing or invalid publication date')
     kind = {'journal-article': 'article', 'proceedings-article': 'article', 'book-chapter': 'chapter', 'book': 'book', 'monograph': 'book', 'edited-book': 'book'}.get(msg.get('type'))
     if not kind:
         raise ValueError('unsupported publication type: ' + str(msg.get('type')))
@@ -148,6 +155,55 @@ def merge(people, records, fetch_works, fetch_metadata, previous=None):
     return status, failures
 
 
+def name_key(value):
+    value = str(value).casefold().replace('đ', 'dj').replace('ı', 'i')
+    return ''.join(c for c in unicodedata.normalize('NFKD', value) if c.isalnum())
+
+
+def verified_supplement(records, status, seeds, fetch_metadata):
+    """Merge curated DOI records without counting them as ORCID retrievals."""
+    index = {doi_key(p.get('doi')): p for p in records if doi_key(p.get('doi'))}
+    next_id = max((p['id'] for p in records), default=0) + 1
+    failures = []
+    for key, entries in seeds.items():
+        if key not in PEOPLE:
+            raise ValueError('unknown curated researcher: ' + key)
+        family, given, _ = PEOPLE[key]
+        state = status['authors'][key]
+        ids, unresolved = [], []
+        for entry in entries:
+            doi = doi_key(entry['doi'])
+            if not doi:
+                raise ValueError('invalid curated DOI')
+            try:
+                item = index.get(doi)
+                # Existing author links are retained; otherwise verify the full author name.
+                if item is None:
+                    item = fetch_metadata(doi, None)
+                matches = any(name_key(a[0]) == name_key(family) and name_key(a[1]) == name_key(given)
+                              for a in item.get('authors', []) if len(a) >= 2)
+                if key not in item.get('lab', []) and not matches:
+                    raise ValueError('full author name not found in citation metadata')
+                if doi not in index:
+                    item['id'] = next_id
+                    next_id += 1
+                    item['source'] = 'Verified DOI/Crossref'
+                    item['verificationUrl'] = entry['evidence']
+                    records.append(item)
+                    index[doi] = item
+                if key not in item['lab']:
+                    item['lab'].append(key)
+                ids.append(item['id'])
+            except Exception as exc:
+                unresolved.append(doi)
+                failures.append(key + ': curated ' + doi + ' ' + type(exc).__name__)
+        by_id = {p['id']: p for p in records}
+        ids = sorted(set(ids), key=lambda i: (tuple(by_id[i].get('publicationDate') or [by_id[i]['year'], 0, 0]), i), reverse=True)
+        state['supplementalIds'] = ids
+        state['supplementalUnresolved'] = unresolved
+    return failures
+
+
 def atomic_write(path, value):
     tmp = path.with_suffix(path.suffix + '.tmp')
     tmp.write_text(value, encoding='utf-8')
@@ -165,6 +221,8 @@ def main():
     status, failures = merge(people, records, lambda oid: get_json(f'https://pub.orcid.org/v3.0/{oid}/works', token), metadata, previous)
     if all(v['state'] == 'error' for v in status['authors'].values()):
         raise SystemExit('All ORCID requests failed. No catalogue changes made.')
+    seeds = json.loads((ROOT / 'scripts/verified_dois.json').read_text(encoding='utf-8'))
+    failures.extend(verified_supplement(records, status, seeds, metadata))
     status['lastRun'] = dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
     print(f'Catalogue: {len(records)} records; {len(failures)} unresolved requests')
     for failure in failures:
