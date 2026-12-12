@@ -4,7 +4,7 @@ const fullName = ([family,given]) => [given,family].filter(Boolean).join(' ');
 const compactName = ([family,given]) => given ? family + ', ' + given.split(/\s+/).map(s=>s[0]+'.').join(' ') : family;
 const names = item => item.group ? [item.group] : item.authors.map(fullName);
 const workCount = n => n+' '+(n===1?'publication':'publications');
-const linkLabel = p => p.doi ? 'DOI' : p.id===18 ? 'Catalogue' : p.id===39 ? 'PDF' : p.id===15 ? 'Issue' : 'Article';
+const linkLabel = p => p.doi ? 'DOI' : p.id===18 ? 'Catalogue' : p.id===39 ? 'PDF' : p.id===15 ? 'Issue' : p.wos ? 'WoS record' : p.source?.startsWith('ORCID') ? 'Source' : 'Article';
 const translit = Object.fromEntries(Array.from('абвгдђежзијклљмнњопрстћуфхцчџш', (c,i)=>[c,'a b v g d dj e z z i j k l lj m n nj o p r s t c u f h c c dz s'.split(' ')[i]]));
 function normalise(x) {
   return String(x).toLowerCase().replace(/[а-яђјљњћџ]/g, c=>translit[c]||c)
@@ -17,19 +17,21 @@ function variants(value) {
 }
 const hasTerm=(text,term)=>text.startsWith(term)||text.includes(' '+term);
 const meta = new Map(publications.map(p=>{
-  const text=variants([p.title,p.alternate,p.venue,p.doi,p.year,p.lang,p.publisher,names(p).join(' '),p.editors?.map(fullName).join(' '),p.note?.match(/ISBN ([-0-9]+)/)?.[1]].filter(Boolean).join(' '));
+  const text=variants([p.title,p.alternate,p.venue,p.doi,p.wos,p.year,p.lang,p.publisher,names(p).join(' '),p.editors?.map(fullName).join(' '),p.note?.match(/ISBN ([-0-9]+)/)?.[1]].filter(Boolean).join(' '));
   const contributors=(collaborationIndex[p.id]||[]).map(raw=>({raw,flat:variants(raw)}));
   return [p.id,{text,contributors}];
 }));
-const firstAuthor = p => p.group || p.authors[0][0];
+const firstAuthor = p => p.group || p.authors[0]?.[0] || p.title;
 const alphabet = new Intl.Collator('en',{sensitivity:'base',numeric:true});
 function filterWorks({q='',type='',author='',year='',sort=''}) {
   const query=q.trim().replace(/^https?:\/\/(dx\.)?doi\.org\//i,'').replace(/^doi\s*:\s*/i,'');
   const terms=normalise(query).split(' ').filter(Boolean);
   const doiSearch=/^10\.\d{4,9}\//.test(query);
+  const wosSearch=/^WOS:\d+$/i.test(query);
   const visible=publications.filter(p=>{
     if((author && !p.lab.includes(author)) || (year && p.year!==Number(year)) || (type && p.type!==type))return false;
-    if(doiSearch)return p.doi.toLowerCase().includes(query.replace(/[.,]$/,'').toLowerCase());
+    if(doiSearch)return String(p.doi||'').toLowerCase().includes(query.replace(/[.,]$/,'').toLowerCase());
+    if(wosSearch)return String(p.wos||'').toUpperCase()===query.toUpperCase();
     const m=meta.get(p.id);
     const remaining=terms.filter(word=>!hasTerm(m.text,word));
     return !remaining.length || m.contributors.some(c=>remaining.every(word=>hasTerm(c.flat,word)));
@@ -38,7 +40,8 @@ function filterWorks({q='',type='',author='',year='',sort=''}) {
     const titleOrder=alphabet.compare(a.title,b.title);
     if(sort==='title')return titleOrder;
     if(sort==='name')return alphabet.compare(firstAuthor(a),firstAuthor(b)) || b.year-a.year || titleOrder;
-    return (sort==='oldest'?a.year-b.year:b.year-a.year) || titleOrder;
+    const date=p=>(p.publicationDate||[p.year,0,0]).reduce((acc,n)=>acc*100+n,0);
+    return (sort==='oldest'?date(a)-date(b):date(b)-date(a)) || titleOrder;
   });
 }
 function sourceLine(p) {
@@ -53,23 +56,24 @@ function reference(p) {
     list.length>1 ? list.slice(0,-1).join(', ')+', & '+list.at(-1) : list[0];
   const title=p.title+(/[.?!]$/.test(p.title)?'':'.');
   let outlet=sourceLine(p);
-  if(p.type==='chapter')outlet='In A. Swennen & M. van der Klink (Eds.), '+p.venue+' (pp. '+p.pages.replace('-','–')+'). '+p.publisher;
+  if(p.type==='chapter')outlet=(p.editors?.length?'In '+p.editors.map(compactName).join(', ')+' (Eds.), ':'In ')+p.venue+(p.pages?' (pp. '+p.pages.replace('-','–')+')':'')+(p.publisher?'. '+p.publisher:'');
   if(p.type==='book')outlet=p.publisher;
-  return by+' ('+p.year+'). '+title+' '+outlet+'.'+(p.doi||p.id===16||p.id===39?' '+p.url:'');
+  if(p.authorsIncomplete && p.orcidCitation && p.orcidCitationType?.toLowerCase()!=='bibtex')return p.orcidCitation+(p.wos?' [WoS: '+p.wos+']':'')+' [ORCID citation; author list not verified]';
+  return (by||'[Author list unavailable]')+' ('+p.year+'). '+title+(outlet?' '+outlet+'.':'')+(p.url?' '+p.url:'')+(p.wos?' ['+p.wos+']':'')+(p.authorsIncomplete?' [Author list incomplete]':'');
 }
 function ris(p){
   const rows=[];
   function add(code,s){if(s)rows.push(code+'  - '+String(s).replace(/[\r\n]+/g,' '));}
   add('TY',{article:'JOUR',chapter:'CHAP',book:'BOOK'}[p.type]);
   add('TI',p.title);
-  if(p.group)add('AU',p.group);else p.authors.forEach(a=>add('AU',a.join(', ')));
-  p.editors?.forEach(a=>add('ED',a.join(', ')));
+  if(p.group)add('AU',p.group);else p.authors.forEach(a=>add('AU',a.filter(Boolean).join(', ')));
+  p.editors?.forEach(a=>add('ED',a.filter(Boolean).join(', ')));
   add('PY',p.year);
   if(p.type!=='book')add(p.type==='chapter'?'T2':'JO',p.venue);
   add('VL',p.volume);add('IS',p.issue);
   const [from,to]=p.pages.split('-');add('SP',from);add('EP',to);
   add('PB',p.publisher);add('CY',p.place);add('DO',p.doi);add('UR',p.url);
-  if(p.id===39)add('N1',p.note);
+  add('AN',p.wos);if(p.note)add('N1',p.note);if(p.authorsIncomplete)add('N1','ORCID author list incomplete; verify before citing.');if(p.orcidCitation)add('N1','ORCID source citation: '+p.orcidCitation);
   return rows.join('\r\n')+'\r\nER  -';
 }
 function bibtex(p){
@@ -80,24 +84,24 @@ function bibtex(p){
   function add(k,v,protect=false){
     if(v)fields.push('  '+k+' = {'+(protect?'{'+clean(v)+'}':clean(v))+'}');
   }
-  add('author',p.group || p.authors.map(a=>a.join(', ')).join(' and '),!!p.group);
+  add('author',p.group || p.authors.map(a=>a.filter(Boolean).join(', ')).join(' and '),!!p.group);
   add('title',p.title,true);add('year',p.year);
   if(p.type!=='book')add(p.type==='chapter'?'booktitle':'journal',p.venue);
-  add('editor',p.editors?.map(a=>a.join(', ')).join(' and '));
+  add('editor',p.editors?.map(a=>a.filter(Boolean).join(', ')).join(' and '));
   add('volume',p.volume);add('number',p.issue);add('pages',p.pages.replace('-','--'));
   add('publisher',p.publisher);add('address',p.place);
   if(p.doi)fields.push('  doi = {'+p.doi+'}');
-  fields.push('  url = {'+p.url+'}');
-  if(p.id===39)add('note',p.note);
+  add('url',p.url);
+  add('note',[p.note,p.wos,p.authorsIncomplete?'ORCID author list incomplete; verify before citing.':'',p.orcidCitation?'ORCID source citation available in catalogue':''].filter(Boolean).join('; '));
   return '@'+at+'{'+key+',\n'+fields.join(',\n')+'\n}';
 }
 function exportText(data,format) {
   if(format==='ris')return data.map(ris).join('\r\n\r\n')+'\r\n';
   if(format==='bib')return data.map(bibtex).join('\n\n')+'\n';
   if(format==='txt')return data.map(reference).join('\n\n');
-  const header=['Year','Type','Title','Authors','Lab authors and contributors','Journal, book or publisher','Volume','Issue','Pages or article number','DOI','URL','Note'];
-  const lines=data.map(p=>[p.year,typeName[p.type],p.title,names(p).join('; '),p.lab.map(k=>fullName(labPeople[k])).join('; '),p.venue,p.volume,p.issue,p.pages,p.doi,p.url,p.note||'']);
-  return '\uFEFF'+[header,...lines].map(fields=>fields.map(x=>'"'+String(x).replaceAll('"','""')+'"').join(',')).join('\r\n')+'\r\n';
+  const header=['Year','Type','Title','Authors','Lab authors and contributors','Journal, book or publisher','Volume','Issue','Pages or article number','DOI','WoS Accession Number','URL','Note','Author list incomplete','ORCID source citation'];
+  const lines=data.map(p=>[p.year,typeName[p.type],p.title,names(p).join('; '),p.lab.map(k=>fullName(labPeople[k])).join('; '),p.venue,p.volume,p.issue,p.pages,p.doi,p.wos||'',p.url,p.note||'',p.authorsIncomplete?'Yes':'No',p.orcidCitation||'']);
+  return '\uFEFF'+[header,...lines].map(fields=>fields.map(x=>'"'+String(x??'').replace(/^[\s]*[=+\-@\t\r]/,m=>"'"+m).replaceAll('"','""')+'"').join(',')).join('\r\n')+'\r\n';
 }
 function saveData(rows,format){
   if(!rows.length)return;
@@ -172,6 +176,7 @@ function initCatalog(){
   }
   function brief(p){
     const list=names(p);
+    if(!list.length)return 'Author list unavailable in ORCID';
     let shown=list.slice(0,3);
     if(list.length===4)shown=list;
     const terms=normalise(query.value).split(' ').filter(Boolean);
@@ -182,8 +187,8 @@ function initCatalog(){
       selectedAuthor=list.find(n=>normalise(n).startsWith(normalise(person[1])+' ')&&normalise(n).endsWith(' '+normalise(person[0]))) || fullName(person);
     }
     const matched=selectedAuthor||list.find(matching)||meta.get(p.id).contributors.find(c=>matching(c.raw))?.raw;
-    const extra=matched&&!shown.includes(matched)?' <span class="named-match">'+(p.group?'Contributor':'Co-author')+' · '+safe(matched)+'</span>':'';
-    return shown.map(n=>n===matched?'<strong>'+safe(n)+'</strong>':safe(n)).join(', ')+(list.length>shown.length?' et al.':'')+extra;
+    const extra=matched&&!shown.includes(matched)?' <span class="named-match">'+(p.group?'Contributor':p.authorsIncomplete?'Linked researcher':'Co-author')+' · '+safe(matched)+'</span>':'';
+    return shown.map(n=>n===matched?'<strong>'+safe(n)+'</strong>':safe(n)).join(', ')+(list.length>shown.length?' et al.':'')+extra+(p.authorsIncomplete?' · Author list incomplete':'');
   }
   function row(p){
     return '<article class="entry"><div class="entry-meta"><span class="entry-year">'+p.year+'</span><span>'+typeName[p.type]+'</span></div>'+
@@ -259,12 +264,12 @@ function initCatalog(){
     selected=p;
     const title=safe(p.title);
     const list=names(p);
-    const byline=list.length>12?'<details class="author-list"><summary>All '+list.length+' authors</summary><p>'+safe(list.join(', '))+'</p></details>':'<p class="all-authors">'+safe(list.join(', '))+'</p>';
+    const byline=list.length>12?'<details class="author-list"><summary>All '+list.length+' authors</summary><p>'+safe(list.join(', '))+'</p></details>':'<p class="all-authors">'+safe(list.join(', ')||'Author list unavailable in ORCID')+'</p>';
     $('cite-body').innerHTML='<span class="label green">'+typeName[p.type]+' · '+p.year+'</span><h2 id="cite-title" lang="'+(p.lang||'en')+'">'+title+'</h2>'+
      byline+'<p class="venue">'+safe(sourceLine(p))+'</p>'+
-     '<a class="persistent-link" href="'+safe(p.url)+'" target="_blank" rel="noopener noreferrer">'+chain+safe(p.doi||({15:'Journal issue',16:'Journal article',18:'Library catalogue (PDF)',39:'Publisher’s PDF'})[p.id])+'</a>'+
-     '<div class="lab-line"><strong>'+(p.group?'Lab contributors':'Lab authors')+'</strong><div>'+p.lab.map(k=>'<a href="publications.html?author='+k+'">'+safe(fullName(labPeople[k]))+'</a>').join('')+'</div></div>'+
-     (p.note?'<p class="record-note">'+safe(p.note)+'</p>':'')+
+     '<a class="persistent-link" href="'+safe(p.url)+'" target="_blank" rel="noopener noreferrer">'+chain+safe(p.doi||p.wos||({15:'Journal issue',16:'Journal article',18:'Library catalogue (PDF)',39:'Publisher’s PDF'})[p.id]||'Source record')+'</a>'+
+     '<div class="lab-line"><strong>'+(p.group?'Lab contributors':p.authorsIncomplete?'Linked ORCID researchers':'Lab authors')+'</strong><div>'+p.lab.map(k=>'<a href="publications.html?author='+k+'">'+safe(fullName(labPeople[k]))+'</a>').join('')+'</div></div>'+
+     (p.note?'<p class="record-note">'+safe(p.note)+'</p>':'')+(p.wos?'<p class="record-note">Web of Science: '+safe(p.wos)+'</p>':'')+(p.authorsIncomplete?'<p class="record-note">Author list incomplete or unavailable in ORCID. Verify before citing.</p>':'')+(p.orcidCitation?'<details><summary>Original ORCID citation</summary><p>'+safe(p.orcidCitation)+'</p></details>':'')+
      '<div class="cite-options" role="group" aria-label="Citation format"><button type="button" data-style="txt">Reference</button><button type="button" data-style="bib">BibTeX</button><button type="button" data-style="ris">RIS</button></div>'+
      '<pre id="source-code" tabindex="0"></pre><div class="clip-row"><button id="copy-cite" class="btn primary" type="button">'+copy+'Copy citation</button><button type="button" id="save-cite" class="btn secondary">Download</button></div><p id="copy-result" role="status"></p>';
     fillSource('txt');

@@ -32,8 +32,8 @@ const AYLAnalytics = (() => {
   }
   const csvCell=x=>'"'+String(x??'').replace(/^[\s]*[=+\-@\t\r]/,m=>"'"+m).replaceAll('"','""')+'"';
   function csv(summary,people){
-    const header=['Catalogue ID','Title','Year','Type','Outlet','DOI','Registered researchers','Source'];
-    const rows=summary.rows.slice().sort((a,b)=>date(b)-date(a)||a.id-b.id).map(p=>[p.id,p.title,p.year,p.type,p.venue,p.doi,unique(p.lab).filter(k=>people[k]).map(k=>fullName(people[k])).join('; '),p.source||'Original catalogue']);
+    const header=['Catalogue ID','Title','Year','Type','Outlet','DOI','WoS Accession Number','Registered researchers','Source'];
+    const rows=summary.rows.slice().sort((a,b)=>date(b)-date(a)||a.id-b.id).map(p=>[p.id,p.title,p.year,p.type,p.venue,p.doi,p.wos||'',unique(p.lab).filter(k=>people[k]).map(k=>fullName(people[k])).join('; '),p.source||'Original catalogue']);
     return '\uFEFF'+[header,...rows].map(r=>r.map(csvCell).join(',')).join('\r\n');
   }
   return {summarize,fullName,csv,date};

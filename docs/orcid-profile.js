@@ -27,7 +27,7 @@
     addList('Additional verified DOI publications',(status.supplementalIds||[]).filter(id=>!orcidIds.includes(id)).slice(0,Math.max(0,10-orcidIds.length)));
     if (!orcidIds.length || status.state!=='ok' || status.supplementalUnresolved?.length) {
       const note=document.createElement('small');
-      note.textContent=status.state==='error'?'ORCID check unavailable; catalogue retained.':status.state==='partial'?'ORCID check incomplete; catalogue retained.':!orcidIds.length?'No eligible public ORCID records retrieved; see the verified catalogue.':'Some additional DOI records could not be imported.';
+      note.textContent=status.state==='error'?'ORCID check unavailable; catalogue retained.':status.state==='partial'?'Some ORCID metadata could not be verified; catalogue retained.':!orcidIds.length?'No eligible public ORCID records retrieved; see the verified catalogue.':'Some additional DOI records could not be imported.';
       card.append(note);
     }
   });
