@@ -1,0 +1,69 @@
+name: Active Youth Lab Pages and ORCID
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['README-ORCID.md']
+  schedule:
+    - cron: '23 6 1,16 * *'
+  workflow_dispatch:
+    inputs:
+      sync_orcid:
+        description: 'Synchronize public ORCID publications'
+        type: boolean
+        default: true
+permissions:
+  contents: read
+concurrency:
+  group: ayl-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test and synchronize
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.sync_orcid)
+        env:
+          ORCID_TOKEN: ${{ secrets.ORCID_TOKEN }}
+        run: |
+          python -m unittest discover -s scripts -p 'test_*.py'
+          python scripts/sync_orcid.py
+      - name: Validate site data
+        run: |
+          node --check docs/publications-data.js
+          node --check docs/orcid-status.js
+          node --check docs/orcid-profile.js
+          node --check docs/publications.js
+      - name: Save publication history
+        run: |
+          git add docs/publications-data.js docs/orcid-status.js
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Update ORCID publication catalogue'
+            git push origin HEAD:main
+          fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy website
+        id: deployment
+        uses: actions/deploy-pages@v4
