@@ -1,0 +1,36 @@
+name: FSFV isolated ORCID analysis
+on:
+  push:
+    branches: [fsfv-research-analytics]
+    paths:
+      - 'fsfv/**'
+      - '.github/workflows/fsfv-analysis.yml'
+permissions:
+  contents: read
+concurrency:
+  group: fsfv-orcid-analysis
+  cancel-in-progress: false
+jobs:
+  collect:
+    if: github.ref == 'refs/heads/fsfv-research-analytics'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate source
+        run: python -m py_compile fsfv/sync_orcid.py
+      - name: Fetch public ORCID works
+        env:
+          ORCID_TOKEN: ${{ secrets.ORCID_TOKEN }}
+        run: python fsfv/sync_orcid.py
+      - name: Upload analysis
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: fsfv-orcid-2022-2026
+          path: fsfv/FSFV_ORCID_rezultati/
+          retention-days: 7
+          if-no-files-found: warn

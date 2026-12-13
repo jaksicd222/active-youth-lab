@@ -1,0 +1,17 @@
+FSFV Novi Sad | Web of Science Core Collection | 2022–2026
+Radni imenik: 48 osoba, 42 ORCID-a, od kojih 1 zahteva proveru.
+
+1. Advanced Search / Query Builder: 41 ORCID (bez spornog ID-a)
+AI=(0000-0002-8860-4866 OR 0000-0001-5883-4997 OR 0000-0002-5912-0483 OR 0000-0002-4006-9833 OR 0000-0003-0046-8554 OR 0000-0003-4675-6850 OR 0000-0002-3170-6829 OR 0000-0002-2075-6038 OR 0000-0002-9271-091X OR 0000-0002-2278-0111 OR 0000-0003-1792-0738 OR 0009-0009-3055-5369 OR 0000-0002-7195-6857 OR 0009-0007-9145-0064 OR 0000-0002-4515-7664 OR 0000-0002-8101-7183 OR 0000-0003-3279-4098 OR 0000-0003-2373-1028 OR 0000-0001-9580-6944 OR 0000-0002-6415-4055 OR 0000-0002-2068-8442 OR 0000-0002-3059-2719 OR 0000-0002-5877-2594 OR 0000-0001-9724-3495 OR 0000-0001-8190-4527 OR 0000-0002-0251-8933 OR 0000-0001-9659-5771 OR 0009-0006-3145-1279 OR 0000-0002-1122-3168 OR 0000-0002-5062-2591 OR 0000-0003-2604-0396 OR 0000-0002-5214-3762 OR 0000-0002-9110-2103 OR 0000-0003-1119-8326 OR 0000-0001-7886-3605 OR 0000-0002-6606-7449 OR 0000-0001-8751-3316 OR 0000-0002-4000-7624 OR 0000-0001-7790-062X OR 0000-0003-3628-4239 OR 0000-0002-2788-493X) AND PY=(2022-2026) AND DT=(Article)
+
+2. Dopunski upit po prezimenu i inicijalu za SVIH 48 (ručna disambiguacija obavezna, uključujući afilijacije van FSFV).
+AU=(Baltic S* OR Banjac B* OR Batez M* OR Cvetkovic M* OR Cvijovic D* OR Cokorilo N* OR Damjanovic S* OR Dimitric G* OR Drapsin M* OR Drid P* OR Imbronjev M* OR Jaksic D* OR Jaksic M* OR Javorac D* OR Vukadinovic Jurisic M* OR Jurisic M* OR Vukadinovic-Jurisic M* OR Karasek B* OR Kojic M* OR Madic D* OR Maksimovic N* OR Manojlovic M* OR Maricic S* OR Marinkovic D* OR Markovic L* OR Matic R* OR Mihajlovic I* OR Milovanovic I* OR Molnar S* OR Nedeljkovic D* OR Obradovic B* OR Obradovic J* OR Obradovic A* OR Pocek S* OR Popovic B* OR Radanovic D* OR Radulovic N* OR Ralic V* OR Ranisavljev M* OR Raskovic B* OR Roklicer R* OR Rudovic V* OR Sindjic M* OR Slankamenac J* OR Stojanovic M* OR Scepanovic T* OR Stajer V* OR Trivic T* OR Tubic T* OR Djordjic V*) AND PY=(2022-2026) AND DT=(Article)
+
+3. Dodatni institucionalni upit (dopuna; proveriti varijante naziva i adrese)
+AD=("Faculty of Sport and Physical Education" AND "Novi Sad") AND PY=(2022-2026) AND DT=(Article)
+
+4. U WoS odabrati samo SCIE, SSCI, ESCI i AHCI. Proveriti finalnu godinu 2022–2026 (PY obuhvata i Early Access). Tip Article; isključiti Review, Correction, Editorial Material i Meeting Abstract ako su istovremeno pogrešno klasifikovani ili ih ne želite. Export > Excel > Full Record. Spojiti rezultate po UT, DOI samo kao pomoćna provera. Ne tretirati AU pogodak kao dokaz identiteta. Proveriti i kolektivna autorstva i varijante imena.
+
+Sporni ORCID: Nebojša Čokorilo 0000-0001-9349-2478
+
+Izvor: https://webofscience.zendesk.com/hc/en-us/articles/26916347018257-Web-of-Science-Core-Collection-Advanced-Search-Field-Tags
