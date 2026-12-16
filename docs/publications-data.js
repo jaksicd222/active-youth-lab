@@ -21142,5 +21142,50 @@ const publications = [
       "0000-0002-6633-3575:179927554"
     ],
     "id": 102
+  },
+  {
+    "type": "article",
+    "title": "Is Physical Activity Always Associated With Lower Anxiety? Associations of Body Weight Perception Discrepancy and Smartphone Use With Anxiety Among Adolescents in Korea",
+    "year": 2026,
+    "venue": "Journal of Physical Activity and Health",
+    "volume": "",
+    "issue": "",
+    "pages": "1-12",
+    "doi": "10.1123/jpah.2026-0526",
+    "url": "https://doi.org/10.1123/jpah.2026-0526",
+    "lab": [
+      "radenko",
+      "stevo"
+    ],
+    "authors": [
+      [
+        "Lee",
+        "Seungman"
+      ],
+      [
+        "Popovic",
+        "Stevo"
+      ],
+      [
+        "Matic",
+        "Radenko"
+      ],
+      [
+        "Jang",
+        "Sou Hyun"
+      ]
+    ],
+    "source": "ORCID/Crossref",
+    "publicationDate": [
+      2026,
+      0,
+      0
+    ],
+    "publisher": "Human Kinetics",
+    "orcidWorkKeys": [
+      "0000-0002-3059-2719:236935771",
+      "0000-0002-6633-3575:236945155"
+    ],
+    "id": 103
   }
 ];
