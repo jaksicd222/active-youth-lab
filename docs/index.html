@@ -14,7 +14,9 @@
 <link rel="apple-touch-icon" href="assets/ay.png">
 <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="logo-3d.css">
 <script defer src="site.js"></script>
+<script defer src="logo-3d.js"></script>
 </head>
 <body class="page-index">
 <a class="skip" href="#content">Skip to content</a>
@@ -49,7 +51,13 @@
   </div>
  </div>
  <div class="hero-art rise">
-  <div class="logo-panel"><img src="assets/active-youth-lab.jpg" alt="Active Youth Lab logo with four children playing and jumping" width="1024" height="1024" fetchpriority="high"></div>
+  <div class="logo-panel ayl-3d-panel">
+   <div class="ayl-3d-stage" id="ayl-3d-stage">
+    <img class="ayl-3d-poster" src="assets/brand/Active_Youth_Lab_3D_transparent.png" alt="Active Youth Lab: blue AY monogram with a stylised young person in motion" width="1400" height="1100" fetchpriority="high">
+    <canvas id="ayl-3d-canvas" aria-hidden="true"></canvas>
+    <button class="ayl-3d-motion" type="button" aria-pressed="false" aria-label="Pause 3D logo animation" hidden><span aria-hidden="true">Ⅱ</span> <span>Pause motion</span></button>
+   </div>
+  </div>
  </div>
  <div class="features rise">
   <article class="panel"><h2>Interdisciplinary</h2><p>Sport science, education, psychology and public health.</p></article>
