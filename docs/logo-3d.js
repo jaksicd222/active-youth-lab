@@ -150,6 +150,7 @@
   }
   function schedule() {if(canAnimate()&&!raf) raf=requestAnimationFrame(tick);else if(!canAnimate()) stop();}
   function syncMotion() {
+    stage.classList.toggle('is-paused',paused);
     toggle.setAttribute('aria-pressed',String(paused));
     toggle.setAttribute('aria-label',paused?'Resume 3D logo animation':'Pause 3D logo animation');
     toggle.children[0].textContent=paused?'▶':'Ⅱ';
@@ -157,7 +158,8 @@
     draw();schedule();
   }
   function fallback() {
-    failed=true;ready=false;stop();stage.classList.remove('has-model');toggle.hidden=true;
+    failed=true;ready=false;stop();stage.classList.remove('has-model');
+    stage.classList.add('has-poster-motion');toggle.hidden=reduced.matches;syncMotion();
   }
   canvas.addEventListener('webglcontextlost',event=>{event.preventDefault();fallback();});
   stage.addEventListener('pointermove',event=>{
@@ -165,10 +167,11 @@
     const rect=stage.getBoundingClientRect();
     aimX=((event.clientX-rect.left)/rect.width-.5)*.37;
     aimY=-((event.clientY-rect.top)/rect.height-.5)*.26;
+    if(failed) {stage.style.setProperty('--ayl-tilt-x', (aimX*36).toFixed(2)+'deg'); stage.style.setProperty('--ayl-tilt-y', (aimY*36).toFixed(2)+'deg');}
   },{passive:true});
-  stage.addEventListener('pointerleave',()=>{aimX=0;aimY=0;});
+  stage.addEventListener('pointerleave',()=>{aimX=0;aimY=0;stage.style.setProperty('--ayl-tilt-x','0deg');stage.style.setProperty('--ayl-tilt-y','0deg');});
   toggle.addEventListener('click',()=>{paused=!paused;aimX=aimY=0;syncMotion();});
-  reduced.addEventListener('change',()=>{if(reduced.matches){paused=true;syncMotion();}else schedule();});
+  reduced.addEventListener('change',()=>{if(reduced.matches){paused=true;syncMotion();}else {toggle.hidden=false;syncMotion();}});
   document.addEventListener('visibilitychange',schedule);
   if('IntersectionObserver' in window) new IntersectionObserver(entries=>{
     inView=entries[0].isIntersecting; schedule();

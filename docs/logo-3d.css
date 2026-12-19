@@ -32,3 +32,19 @@
  .ayl-3d-stage .ayl-3d-poster,.ayl-3d-stage canvas{transition:none!important}
  .ayl-3d-motion{display:none!important}
 }
+
+/* CSS motion fallback for browsers without WebGL. It never replaces a loaded GLB. */
+.ayl-3d-stage.has-poster-motion .ayl-3d-poster{
+ transform-origin:center;animation:ayl-poster-sway 7s ease-in-out infinite;
+ will-change:transform;
+}
+.ayl-3d-stage.has-poster-motion.is-paused .ayl-3d-poster{
+ animation-play-state:paused;
+}
+@keyframes ayl-poster-sway{
+ 0%,100%{transform:perspective(850px) rotateY(calc(var(--ayl-tilt-x,0deg) - 6deg)) rotateX(calc(var(--ayl-tilt-y,0deg) + 2deg)) translateY(3px)}
+ 50%{transform:perspective(850px) rotateY(calc(var(--ayl-tilt-x,0deg) + 6deg)) rotateX(calc(var(--ayl-tilt-y,0deg) - 2deg)) translateY(-4px)}
+}
+@media(prefers-reduced-motion:reduce){
+ .ayl-3d-stage.has-poster-motion .ayl-3d-poster{animation:none!important;transform:none!important;will-change:auto}
+}
