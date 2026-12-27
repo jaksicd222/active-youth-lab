@@ -4,7 +4,7 @@ This development branch introduces a research-identity homepage and an independe
 
 ## Review before release
 
-- Research lead and group roles: confirm with the actual research lead and host institution. AYL is presented as a university-based group, not a separate university, accredited entity or legal organization.
+- Leadership: the proposed AYL 3.0 structure designates Prof. Dr. Damjan Jakšić as Principal Investigator (PI), with Prof. Dr. Višnja Đorđić retaining the Research Lead role. Confirm formal institutional recognition and authority to apply for external programmes before release. AYL is presented as a university-based group, not a separate university, accredited entity or legal organization.
 - Institutional affiliation: link the faculty's official website and staff profile. If applicable, request an authorized institutional page confirming the lab and its leadership. Do not publish an unapproved affiliation or a certificate.
 - Research evidence: the institutional profile lists eight selected published works with independently checkable DOI links. These are research contributions by members, not asserted to be AYL-funded projects.
 - Verify directory entries and contact addresses with their owners; external collaborators retain their own institutions.

@@ -2,10 +2,10 @@ const $=id=>document.getElementById(id);
 const escapeHTML=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const records=typeof publications==="undefined"?[]:publications;
 const researchers=[
+["damjan","Dr. Damjan Jakšić","Principal Investigator (PI)","Applies statistics, psychometrics and research methods to sport and physical activity. Research includes handball performance and physical fitness assessment.","0000-0002-2278-0111","damjan.jaksic@fsfvns.edu.rs","damjan.jpg","core"],
 ["visnja","Dr. Višnja Đorđić","Research Lead","Studies sport, physical education and positive youth development. Has led Serbian teams in WHO Childhood Obesity Surveillance Initiative and Global Matrix.","0000-0002-2788-493X","visnja.djordjic@fsfvns.edu.rs","visnja.jpg","core"],
 ["tanja","Dr. Tatjana Tubić","Senior Research Associate","Studies motivation, mental health and social development in young people participating in sport and physical activity.","0000-0003-3628-4239","tatjana.tubic@fsfvns.edu.rs","tanja.jpg","core"],
 ["radenko","Dr. Radenko Matić","Senior Research Associate","Works on European projects, international sport partnerships and entrepreneurship.","0000-0002-3059-2719","radenko.matic@fsfvns.edu.rs","radenko.jpg","core"],
-["damjan","Dr. Damjan Jakšić","Data Analyst","Applies statistics, psychometrics and research methods to sport and physical activity. Research includes handball performance and physical fitness assessment.","0000-0002-2278-0111","damjan.jaksic@fsfvns.edu.rs","damjan.jpg","core"],
 ["lidija","Dr. Lidija Marković","Research Associate","Studies how the school environment shapes children's activity and health habits. Combines research with teaching and mentoring.","0000-0002-2068-8442","lidija.markovic@fsfvns.edu.rs","lidija.jpg","core"],
 ["milorad","Milorad Jakšić","Junior Researcher · PhD Candidate","Combines competitive swimming and water rescue experience with research on swimming technique and water safety.","0000-0003-1792-0738","milorad.jaksic@fsfvns.edu.rs","milorad.jpg","core"],
 ["stefan","Stefan Maričić","Junior Researcher · PhD Candidate","Studies plyometric training, neuromuscular testing, performance analysis and systematic reviews.","0000-0001-9580-6944","stefan.maricic@fsfvns.edu.rs","stefan.jpg","core"],
