@@ -1,88 +1,41 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Active Youth Lab</title>
-<meta name="description" content="Laboratory for Physical Activity, Health, and Positive Youth Development at the University of Novi Sad.">
-<meta name="theme-color" content="#f7fbff">
-<meta property="og:title" content="Active Youth Lab">
-<meta property="og:description" content="Laboratory for Physical Activity, Health, and Positive Youth Development at the University of Novi Sad.">
-<meta property="og:type" content="website">
-<meta property="og:image" content="assets/active-youth-lab.jpg">
-<link rel="icon" href="assets/brand/AYL_3D_Mark.png" type="image/png">
-<link rel="apple-touch-icon" href="assets/brand/AYL_3D_Mark.png">
-<link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="site.css">
-<link rel="stylesheet" href="logo-3d.css?v=20261219-2">
-<script defer src="site.js"></script>
-<script defer src="logo-3d.js?v=20261219-2"></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Active Youth Lab | Research for an active generation</title>
+<meta name="description" content="Active Youth Lab, a research group based at the Faculty of Sport and Physical Education, University of Novi Sad: physical activity, exercise science, population health and youth development.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Active Youth Lab","alternateName":"Laboratory for Physical Activity, Health and Positive Youth Development","description":"Interdisciplinary research group based at the Faculty of Sport and Physical Education, University of Novi Sad, Serbia.","email":"activeyouthlab@fsfvns.edu.rs","address":{"@type":"PostalAddress","streetAddress":"Lovćenska 16","postalCode":"21000","addressLocality":"Novi Sad","addressCountry":"RS"},"parentOrganization":{"@type":"Organization","name":"Faculty of Sport and Physical Education, University of Novi Sad","url":"https://fsfvns.edu.rs/"},"sameAs":["https://aylab.usite.pro/"]}</script>
+<link rel="icon" href="assets/brand/AYL_3D_Mark.png"><link rel="stylesheet" href="ayl-v3.css">
+<script defer src="publications-data.js"></script><script defer src="ayl-v3.js"></script>
 </head>
-<body class="page-index">
-<a class="skip" href="#content">Skip to content</a>
-<header class="top">
- <div class="wrap bar">
- <a class="brand" href="index.html" aria-label="Active Youth Lab home">
-  <img width="46" height="46" src="assets/brand/AYL_3D_Mark.png" alt="">
-  <span>Active Youth Lab<small>Physical Activity • Health • Positive Youth Development</small></span>
- </a>
- <button type="button" id="sound-button" aria-label="Background music" aria-pressed="false" title="Play background music"><svg class="ic ic-mute" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h3l5-4v14l-5-4H4V9Zm12 1 5 5m0-5-5 5"/></svg><svg class="ic ic-sound" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h3l5-4v14l-5-4H3V9Zm12-1a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></svg><span>Music off</span></button>
- <button type="button" class="menu" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><svg class="ic ic-menu" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18M3 12h18M3 19h18"/></svg><svg class="ic ic-close" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
- <nav id="nav" aria-label="Main"><a href="index.html" aria-current="page">About</a>
-<a href="research.html">Research</a>
-<a href="publications.html">Publications</a>
-<a href="analytics.html">Analytics</a>
-<a href="team.html">Team</a>
-<a href="news.html">News</a>
-<a href="contact.html">Contact</a>
-</nav>
- </div>
-</header>
-<main id="content" class="wrap" tabindex="-1">
-
-<section class="hero">
- <div class="hero-copy rise">
-  <span class="label hero-label">Laboratory for Physical Activity, Health, and Positive Youth Development</span>
-  <h1>Advancing active,<br> healthy, and<br> thriving youth.</h1>
-  <p>We study how physical activity shapes health, learning and well-being from childhood to early adulthood. We work with schools and communities to put that research into practice.</p>
-  <div class="actions">
-   <a class="btn primary" href="research.html">Explore Our Research</a>
-   <a class="btn secondary" href="team.html">Meet the Team</a>
-  </div>
- </div>
- <div class="hero-art rise">
-  <div class="logo-panel ayl-3d-panel">
-   <div class="ayl-3d-stage" id="ayl-3d-stage">
-    <img class="ayl-3d-poster" src="assets/brand/Active_Youth_Lab_3D_transparent.png" alt="Active Youth Lab: blue AY monogram with a stylised young person in motion" width="1400" height="1100" fetchpriority="high">
-    <canvas id="ayl-3d-canvas" aria-hidden="true"></canvas>
-    <button class="ayl-3d-motion" type="button" aria-pressed="false" aria-label="Pause 3D logo animation" hidden><span aria-hidden="true">Ⅱ</span> <span>Pause motion</span></button>
-   </div>
-  </div>
- </div>
- <div class="features rise">
-  <article class="panel"><h2>Interdisciplinary</h2><p>Sport science, education, psychology and public health.</p></article>
-  <article class="panel"><h2>Evidence-Based</h2><p>Research that helps teachers and coaches make decisions.</p></article>
-  <article class="panel"><h2>Impact-Oriented</h2><p>More opportunities for young people to be active every day.</p></article>
- </div>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<div class="institution"><div class="wrap inst-inner"><span><a href="https://fsfvns.edu.rs/" target="_blank" rel="noopener">Faculty of Sport and Physical Education</a> <span class="sep">/</span> University of Novi Sad</span><a href="https://aylab.usite.pro/" target="_blank" rel="noopener">Original AYL website ↗</a></div></div>
+<header class="header"><div class="wrap navrow">
+<a class="brand" href="#home"><img src="assets/brand/AYL_3D_Mark.png" alt=""><span>Active Youth <strong>Lab</strong><small>Movement · Health · Development</small></span></a>
+<button id="menu" class="menu" aria-label="Open navigation" aria-expanded="false">☰</button>
+<nav id="nav" aria-label="Main navigation"><a href="#home">Overview</a><a href="#research">Research</a><a href="#team">People</a><a href="#publications">Publications</a><a href="#analytics">Analytics</a><a href="#open">Open Science</a><a href="lab-profile.html">Lab profile</a><a href="#contact" class="nav-contact">Contact</a></nav>
+</div></header>
+<main id="main">
+<section class="page" id="page-home">
+<div class="hero"><div class="wrap hero-grid">
+<div class="hero-copy"><div class="eyebrow"><span></span> Research laboratory · Novi Sad, Serbia</div><h1>Research for an<br><em>active generation.</em></h1><p>We investigate how physical activity, sport and education shape health, physical fitness, motor performance and development across childhood and adolescence. Our work combines exercise science, public health and education.</p><div class="hero-actions"><a class="button primary" href="#research">Explore our research</a><a class="button light" href="lab-profile.html">Institutional profile</a></div><div class="hero-affil"><span class="affil-mark">UNS</span><span>University of Novi Sad<br><strong>Faculty of Sport and Physical Education</strong></span></div></div>
+<figure class="hero-photo"><img src="assets/conference/11-sm.webp" alt="Active Youth Lab delegates at PASTECHL 2026"><figcaption><span class="dot"></span> PASTECHL 2026 <span>Research in action</span></figcaption></figure>
+</div></div>
+<div class="wrap stats-wrap"><div class="stats-bar" id="home-stats"></div></div>
+<section class="wrap identity-strip"><div><div class="eyebrow blue">Institutional identity</div><h2>University-based research group</h2><p>Faculty of Sport and Physical Education, University of Novi Sad, Serbia. The lab brings together academic staff, junior researchers and international collaborators.</p><div class="identity-links"><a class="text-link" href="https://fsfvns.edu.rs/" target="_blank" rel="noopener">Official faculty website</a><a class="text-link" href="lab-profile.html#evidence">Selected research evidence</a></div></div><article class="identity-lead"><img src="assets/people/visnja.jpg" alt="Prof. Dr. Višnja Đorđić"><div><small>Research lead</small><h3>Prof. Dr. Višnja Đorđić</h3><p>Full Professor, University of Novi Sad</p><a class="text-link" href="https://fsfvns.edu.rs/dr-visnja-djordjic/" target="_blank" rel="noopener">Institutional faculty profile</a></div></article></section>
+<section class="wrap section"><div class="section-head"><div><div class="eyebrow blue">Research programme</div><h2>Movement, health and human potential.</h2></div><a class="text-link" href="#research">All research areas</a></div><div class="area-grid" id="home-areas"></div></section>
+<section class="data-feature"><div class="wrap feature-grid"><div><div class="eyebrow pale">Research intelligence</div><h2>From evidence<br>to understanding.</h2><p>Explore our publication catalogue, research activity and collaborative work. The data are drawn from the existing AYL bibliographic records.</p><a href="#analytics" class="button white">Explore analytics</a></div><div class="chart-preview"><div class="chart-header"><div><small>Publication catalogue</small><h3>Research output by year</h3></div><span id="chart-range"></span></div><div id="home-chart" class="bar-chart"></div><p>Counts of unique catalogue records, not citation impact.</p></div></div></section>
+<section class="wrap section"><div class="section-head"><div><div class="eyebrow blue">Our people</div><h2>Research across disciplines.</h2></div><a class="text-link" href="#team">View all researchers</a></div><div class="people-preview" id="people-preview"></div></section>
+<section class="wrap section news-section"><div class="section-head"><div><div class="eyebrow blue">Research in practice</div><h2>Lab activity and developments.</h2></div></div><div class="news-grid"><article class="news-card"><img src="assets/conference/11-sm.webp" alt="PASTECHL 2026 conference delegates"><div><small>CONFERENCE · APRIL 2026</small><h3>Active Youth Lab at PASTECHL 2026</h3><p>Lab members gave keynote lectures, presented research and took part in the scientific board.</p><a href="news.html" class="text-link">Lab news &amp; conference reports</a></div></article><article class="news-card"><img src="assets/hpc.jpg" alt="Health Problems of Civilization journal cover" class="journal"><div><small>PUBLICATION · 2026</small><h3>Physical activity motives in Vojvodina</h3><p>Age- and sex-specific patterns of motivation for physical activity.</p><a class="text-link" href="https://doi.org/10.29316/hpc/218911" target="_blank" rel="noopener">Read the article</a></div></article><article class="news-card"><img src="assets/conference/10-sm.webp" alt="Conference audience"><div><small>OPEN SCIENCE · DEVELOPMENT PROPOSAL</small><h3>Reproducible research & AI methods</h3><p>A proposed hub for statistical workflows, protocols and responsible use of AI in research.</p><a href="#open" class="text-link">Explore the proposal</a></div></article></div></section>
 </section>
-<section id="about" class="split about">
- <article class="panel deep">
-  <span class="label">About the Lab</span>
-  <h2>A research space for youth, movement and health.</h2>
-  <p>What makes a child want to take part in physical education? What keeps a teenager active outside school? Our researchers and educators examine how teaching, motivation, social relationships and everyday routines shape these choices.</p>
-  <ul class="facts"><li><span class="mark"><svg class="ic ic-science" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6L4 19q-1 2 2 2h12q3 0 2-2L14 9V3M8 13h8"/><circle cx="10" cy="17" r=".7"/></svg></span><div><strong>Research</strong><p>We study how physical activity and sport relate to young people’s health and development.</p></div></li><li><span class="mark"><svg class="ic ic-school" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m2 9 10-5 10 5-10 5L2 9Zm4 2v6q6 4 12 0v-6m3-1v7"/></svg></span><div><strong>School practice</strong><p>We work with educators to bring research findings into lessons and after-school activities.</p></div></li><li><span class="mark"><svg class="ic ic-partners" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2 20v-2a5 5 0 0 1 5-4h4a5 5 0 0 1 5 4v2m0-15a3.3 3.3 0 0 1 0 6.5M18 14c2.2.5 3.6 1.6 3.6 4V20"/></svg></span><div><strong>Collaboration</strong><p>We bring together researchers, schools and community partners in Serbia and abroad.</p></div></li></ul>
- </article>
- <article class="mission deep">
-  <div><span class="label inverse">Our Mission</span>
-  <h2>To help young people build active lives through research and education.</h2>
-  <p>We work with the people who shape a young person’s day. Together with teachers, coaches and community partners, we design and evaluate ways to make movement part of school and everyday life.</p></div>
-  <a href="contact.html" class="btn secondary">Start a Collaboration</a>
- </article>
-</section>
-<audio id="music" src="assets/sounds/u-svetu.mp3" loop preload="none"></audio>
-
-
+<section class="page" id="page-research" hidden><div class="page-top"><div class="wrap"><div class="eyebrow">Research programme</div><h1>What we study.</h1><p>Interdisciplinary research on physical activity, health, education and youth development.</p></div></div><div class="wrap section"><div id="all-areas" class="area-grid all-areas"></div><div class="section-head mt"><div><div class="eyebrow blue">Research experience</div><h2>Population health and applied sport science.</h2></div></div><div class="two-grid"><article class="info-card"><h3>Childhood Obesity Surveillance Initiative</h3><p>Research lead Višnja Đorđić has led Serbian teams in the WHO Childhood Obesity Surveillance Initiative. The programme provides context for examining childhood health and activity.</p><a href="#team" class="text-link">Research lead profile</a></article><article class="info-card"><h3>Global Matrix</h3><p>Experience in international physical activity assessment and comparison of indicators across countries.</p><a href="#team" class="text-link">Meet the researchers</a></article></div><div class="callout"><h3>Exercise science, anthropometry and quantitative movement research</h3><p>Selected publications by team members include studies of body composition, physical fitness, neuromuscular performance, strength, jump kinetics and physical activity epidemiology. These publications document the group's interdisciplinary expertise; not all studies are institutional AYL projects.</p><a href="lab-profile.html#evidence" class="button primary">View published research evidence</a></div></div></section>
+<section class="page" id="page-team" hidden><div class="page-top"><div class="wrap"><div class="eyebrow">People & collaboration</div><h1>People behind the research.</h1><p>Academic staff, junior researchers and international collaborators.</p></div></div><div class="wrap section"><div class="filter-line"><div class="segmented" id="team-filter"><button data-group="all" class="active">All researchers</button><button data-group="core">University of Novi Sad</button><button data-group="external">External collaborators</button></div><input id="team-search" type="search" placeholder="Search researchers" aria-label="Search researchers"></div><div class="team-grid" id="team-grid"></div><div class="callout"><h3>Students & full CVs</h3><p>The existing AYL site remains the reference for protected student access and full profile records.</p><a class="button primary" href="https://aylab.usite.pro/index/students/0-19" target="_blank" rel="noopener">Student access</a> <a class="button light" href="team.html">Full researcher CVs</a></div></div></section>
+<section class="page" id="page-publications" hidden><div class="page-top"><div class="wrap"><div class="eyebrow">Research library</div><h1>Publications.</h1><p>Search existing catalogue records by title, researcher, year and publication type.</p></div></div><div class="wrap section"><div class="filter-panel"><label>Search title, author or DOI<input id="pub-search" type="search" placeholder="Search the catalogue"></label><label>Researcher<select id="pub-author"></select></label><label>Year<select id="pub-year"></select></label><label>Type<select id="pub-type"></select></label><button id="pub-reset" class="button light">Reset</button></div><div class="results-head"><strong id="pub-count"></strong><button id="export-pubs" class="button light">Export CSV</button></div><div id="pub-list" class="pub-list"></div><div id="pagination" class="pagination"></div><p class="fine">Catalogue records include selected publications and public ORCID records. This is not a complete career bibliography. <a href="publications.html" class="text-link">Full publication tools</a></p></div></section>
+<section class="page" id="page-analytics" hidden><div class="page-top"><div class="wrap"><div class="eyebrow">Research intelligence</div><h1>Research analytics.</h1><p>Descriptive analysis of the lab's publication catalogue.</p></div></div><div class="wrap section"><div class="filter-panel analytics-filter"><label>Researcher<select id="ana-author"></select></label><label>From year<select id="ana-from"></select></label><label>To year<select id="ana-to"></select></label><button class="button light" id="ana-reset">Reset</button></div><div class="analytics-kpis" id="ana-kpis"></div><div class="analytics-grid"><article class="info-card"><h3>Publication activity</h3><div class="bar-chart big-chart" id="ana-chart"></div></article><article class="info-card"><h3>Publication types</h3><div id="type-chart" class="hbars"></div></article><article class="info-card wide"><h3>Researcher activity</h3><div class="table-scroll"><table><thead><tr><th>Researcher</th><th>Catalogue records</th><th>With DOI</th><th>Shared records</th></tr></thead><tbody id="ana-table"></tbody></table></div></article></div><p><a class="text-link" href="analytics.html">Full analytics dashboard and co-authorship network</a></p><div class="callout"><h3>Methods and interpretation</h3><p>Each unique record is counted once in totals and once per associated lab member in researcher counts. A shared record has two or more registered researchers. Counts are descriptive and do not measure journal quality, citation impact or research contribution.</p></div></div></section>
+<section class="page" id="page-open" hidden><div class="page-top"><div class="wrap"><div class="eyebrow">Proposed development</div><h1>Open Science & AI.</h1><p>A proposal for a transparent, reproducible and interdisciplinary research infrastructure.</p></div></div><div class="wrap section"><div class="open-intro"><div><div class="eyebrow blue">Research methods</div><h2>Make research easier to verify.</h2><p>AYL 3.0 could provide a structured library of documented protocols, analysis procedures, public code and approved research outputs. Data access must follow ethics approval and institutional policies.</p></div><a href="https://github.com/jaksicd222/active-youth-lab" target="_blank" rel="noopener" class="button primary">Existing AYL repository</a></div><div class="two-grid"><article class="info-card"><span class="tag">Proposed section</span><h3>Methods & protocols</h3><p>Versioned testing protocols, statistical analysis plans, data dictionaries and reproducibility checklists.</p></article><article class="info-card"><span class="tag">Proposed section</span><h3>Research software</h3><p>Statistical utilities, reproducible analysis scripts and tools for the assessment of physical activity and performance.</p></article><article class="info-card"><span class="tag">Proposed section</span><h3>AI in sport and exercise science</h3><p>Evaluation of AI-generated recommendations, methodology, reliability and safety. Potential links to related research projects, subject to approval.</p></article><article class="info-card"><span class="tag">Proposed section</span><h3>Research data & ethics</h3><p>Share only approved, appropriately de-identified data. Document provenance, access conditions, consent and limitations.</p></article></div><div class="callout"><h3>Institutional research profile</h3><p>The public profile provides the lab’s institutional affiliation, leadership, research areas, members and links to selected publications. It is intended as a factual resource for collaboration and verification, not as an institutional certificate.</p><a href="lab-profile.html" class="button primary">View and print lab profile</a><button class="button light" id="print-profile">Print directory</button></div></div></section>
+<section class="page" id="page-contact" hidden><div class="page-top"><div class="wrap"><div class="eyebrow">Collaboration</div><h1>Let's work together.</h1><p>Connect with the lab about research partnerships, student involvement, joint publications and projects.</p></div></div><div class="wrap section two-grid"><article class="info-card"><h3>Institutional contact</h3><p>Faculty of Sport and Physical Education<br>University of Novi Sad<br>Lovćenska 16, 21000 Novi Sad, Serbia</p><p><a class="text-link" href="mailto:activeyouthlab@fsfvns.edu.rs">activeyouthlab@fsfvns.edu.rs</a></p><a class="button primary" href="mailto:activeyouthlab@fsfvns.edu.rs?subject=AYL%20Research%20collaboration">Email the lab</a></article><article class="info-card"><h3>Research cooperation</h3><p>Joint studies, research exchanges, school and community projects, scientific meetings and support for reproducible research.</p><a class="text-link" href="#team">Find a researcher</a><hr><h3>Original website</h3><p><a class="text-link" href="https://aylab.usite.pro/" target="_blank" rel="noopener">aylab.usite.pro</a></p></article></div></section>
 </main>
-<footer><div class="wrap footer-content"><span>Copyright © 2026 &nbsp; | &nbsp; Active Youth Lab</span><span>by D. Jakšić</span><a href="mailto:damjan.jaksic@fsfvns.edu.rs">damjan.jaksic@fsfvns.edu.rs</a></div></footer>
-</body>
-</html>
+<footer><div class="wrap footer-main"><div><a class="brand footer-brand" href="#home"><img src="assets/brand/AYL_3D_Mark.png" alt=""><span>Active Youth <strong>Lab</strong></span></a><p>Laboratory for Physical Activity, Health and Positive Youth Development<br>University of Novi Sad, Serbia</p></div><div class="footer-links"><a href="#research">Research</a><a href="#team">People</a><a href="#publications">Publications</a><a href="lab-profile.html">Lab profile</a><a href="#contact">Contact</a></div></div><div class="wrap footer-sub"><span>© 2026 Active Youth Lab</span><span>3.0 development · awaiting institutional review</span></div></footer>
+<section id="print-sheet" aria-hidden="true"><h1>Active Youth Lab</h1><p>Laboratory for Physical Activity, Health and Positive Youth Development</p><p><strong>Faculty of Sport and Physical Education, University of Novi Sad</strong><br>Lovćenska 16, 21000 Novi Sad, Serbia</p><p>Institutional contact: activeyouthlab@fsfvns.edu.rs<br>Original website: aylab.usite.pro</p><h2>Research areas</h2><ul id="print-areas"></ul><h2>Research team and collaborators</h2><div id="print-people"></div><h2>Publication catalogue</h2><p id="print-count"></p><p><small>Informational profile compiled from the existing AYL repository, 27 December 2026. Prototype only; this is not an institutional certificate or proof of eligibility for another programme.</small></p></section><dialog id="person-dialog"><button aria-label="Close profile" class="dialog-close">×</button><div id="person-detail"></div></dialog>
+</body></html>
