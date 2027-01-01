@@ -21187,5 +21187,107 @@ const publications = [
       "0000-0002-6633-3575:236945155"
     ],
     "id": 103
+  },
+  {
+    "type": "article",
+    "title": "Perceived stress, physical activity and quality of life in middle-aged women: A cross-sectional comparison of regular yoga practitioners and inactive controls",
+    "year": 2026,
+    "venue": "Journal of ROL Sport Sciences",
+    "volume": "9",
+    "issue": "",
+    "pages": "1-7",
+    "doi": "10.70736/jrolss.2418",
+    "url": "https://doi.org/10.70736/jrolss.2418",
+    "lab": [
+      "tanja"
+    ],
+    "authors": [
+      [
+        "Cvetković",
+        "Milan"
+      ],
+      [
+        "Popović",
+        "Boris"
+      ],
+      [
+        "Obradović",
+        "Borislav"
+      ],
+      [
+        "Radanović",
+        "Danilo"
+      ],
+      [
+        "Šćepanović",
+        "Tijana"
+      ],
+      [
+        "Rašković",
+        "Bojan"
+      ],
+      [
+        "Marinković",
+        "Dragan"
+      ],
+      [
+        "Kojić",
+        "Miloš"
+      ],
+      [
+        "Damjanović",
+        "Snežana"
+      ]
+    ],
+    "source": "ORCID/Crossref",
+    "publicationDate": [
+      2026,
+      12,
+      20
+    ],
+    "publisher": "Red & River Publications",
+    "orcidWorkKeys": [
+      "0000-0003-3628-4239:237366834"
+    ],
+    "id": 104
+  },
+  {
+    "type": "article",
+    "title": "Intersectoral Cooperation in Civil Society Sports Programs for Children Without Parental Care in Serbia",
+    "year": 2026,
+    "venue": "Exercise and Quality of Life",
+    "volume": "18",
+    "issue": "2",
+    "pages": "1-10",
+    "doi": "10.31382/20261201",
+    "url": "https://doi.org/10.31382/20261201",
+    "lab": [
+      "radenko"
+    ],
+    "authors": [
+      [
+        "Spaic",
+        "Petar"
+      ],
+      [
+        "M. Milovanović",
+        "Ivana"
+      ],
+      [
+        "Matic",
+        "Radenko"
+      ]
+    ],
+    "source": "ORCID/Crossref",
+    "publicationDate": [
+      2026,
+      12,
+      29
+    ],
+    "publisher": "Faculty of Sport and Physical Education, Novi Sad University",
+    "orcidWorkKeys": [
+      "0000-0002-3059-2719:238285046"
+    ],
+    "id": 105
   }
 ];
